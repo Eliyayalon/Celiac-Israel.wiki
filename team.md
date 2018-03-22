@@ -9,3 +9,14 @@
 ## **Team diversity** 
 ***
 each of ours the members came from different religion,grow up in different location of Israel and from different background gives us the ability to override the project from all possible perspectives.
+
+##**Customer Identification**
+***
+The Customer is an organization called: The Celiac Association in Israel
+
+##**Additional stakeholders**
+***
+The people to whom the app is intended: 
+people with celiac (counted as 30,000 pepole in Isreal),
+They friends and they family,
+People with gluten sensitivity and people who avoid gluten for diet reasons.

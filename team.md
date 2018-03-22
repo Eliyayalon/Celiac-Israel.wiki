@@ -20,3 +20,10 @@ The people to whom the app is intended:
 people with celiac (counted as 30,000 pepole in Isreal),
 They friends and they family,
 People with gluten sensitivity and people who avoid gluten for diet reasons.
+
+## **Team values**
+***
+## **Code of Conduct for Donors**
+***
+## **Modes of communication planned**
+***

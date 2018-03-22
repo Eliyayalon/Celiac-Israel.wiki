@@ -27,3 +27,4 @@ People with gluten sensitivity and people who avoid gluten for diet reasons.
 ***
 ## **Modes of communication planned**
 ***
+we have a whatsApp group, a chat at gitter,a phone numbers to call each others.

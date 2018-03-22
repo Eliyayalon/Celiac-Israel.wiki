@@ -23,7 +23,7 @@ People with gluten sensitivity and people who avoid gluten for diet reasons.
 
 ## **Team values**
 ***
-We are responsible and highly motivated.
+We are responsible, highly motivated, Creative, think outside the box and Strive for excellence.
 
 ## **Code of Conduct for Donors**
 ***

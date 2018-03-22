@@ -3,6 +3,4 @@ TEAM MEMBERS
 * yudit12
 * libikroizer
 * adielre
-* 
-***
-Eliyayalon
+* Eliyayalon

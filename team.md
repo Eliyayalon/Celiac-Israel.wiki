@@ -1,4 +1,4 @@
-## **TEAM MEMBERS**
+## **Team members**
 ***
 * hallel1
 * yudit12

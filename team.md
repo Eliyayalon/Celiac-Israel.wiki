@@ -4,7 +4,7 @@
 * [Hallel Davdian](https://github.com/hallel1)-female, 21 years old,soldier-student,lives in Ma'aleh Adumim
 * [Libi Kroizer](https://github.com/libikroizer)-female, 24 years old, engaged, live in jerusalem
 * [Adiel Reuven](https://github.com/adielre)- male,??years old, married, live in jerusalem
-* [Eliya aylon](https://github.com/Eliyayalon)-female, 23 years old, engaged, live in jerusalem
+* [Eliya aylon](https://github.com/Eliyayalon)-female, 23 years old, live in jerusalem
 * [Yehudit Perel](https://github.com/yudit12)-female,24 years old, lives in Psagot
 
 ## **Team diversity** 

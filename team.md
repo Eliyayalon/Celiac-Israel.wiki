@@ -14,9 +14,9 @@ each of ours the members came from different religion,grow up in different locat
 ## **Customer Identification**
 ***
 * Name:The Celiac Association in Israel
-* contact-man:
-* phone:
-* Email:
+* contact-man: Tal 
+* phone: 054-3106010
+* Email: tal@celiac.org.il
 
 ## **Additional stakeholders**
 ***

@@ -1,12 +1,11 @@
 ##  **Team members**
-* ***
 
 ***
-* [Hallel Davdian](https://github.com/hallel1)-21 years old,soldier-student
-* [Libi Kroizer](https://github.com/libikroizer)
-* [Adiel Reuven](https://github.com/adielre)
-* [Eliya aylon](https://github.com/Eliyayalon)
-* [Yehudit Perel](https://github.com/yudit12)
+* [Hallel Davdian](https://github.com/hallel1)-female, 21 years old,soldier-student,lives in Ma'aleh Adumim
+* [Libi Kroizer](https://github.com/libikroizer)-female, 24 years old, engaged, live in jerusalem
+* [Adiel Reuven](https://github.com/adielre)- male,??years old, married, live in jerusalem
+* [Eliya aylon](https://github.com/Eliyayalon)-female, 23 years old, engaged, live in jerusalem
+* [Yehudit Perel](https://github.com/yudit12)-female,24 years old, lives in Psagot
 
 ## **Team diversity** 
 ***

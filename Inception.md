@@ -2,12 +2,12 @@
 ## A list of general and primary characteristics of our App
 ## Initial planning and evaluation
 ## Risk Management
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
+| Description of the risk  |probability| impact | Mitigation Plan |
+| ------------------------ | --------- | ------ | --------------- |
+| Failure to comply times  | High      | Medium | Set more times at week with the team|
 | Content Cell  | Content Cell  |
 
-<br\>
+<br>
 ##development enviroment
 
 ## Product Distribution

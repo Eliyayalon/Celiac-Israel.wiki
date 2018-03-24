@@ -3,6 +3,9 @@ we will use the Agile method, thus working in two-week etrations.
 
  (http://searchcio.techtarget.com/definition/Agile-project-management)
 ## A list of general and primary characteristics of our App
+* An application that will supports all devices
+*Will allow search for restaurants that support Adjustment for a Celiac owners , based by name or location.
+*Rating and opinions on restaurants will optional
 
 ## Initial planning and evaluation
 ## Risk Management

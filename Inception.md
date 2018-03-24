@@ -38,6 +38,6 @@ The code will be shared using a GitHub system.
 ## Coding conventions
 Coding conventions according to JS conventions.
 ## use-case
-
+![](https://drive.google.com/open?id=0B5do8kB_2K0qLVFoWnlGTlBrMUFSTlFmSnRtQV9WYVdCRzBV)
 * Note
 Note all  fields may be changed after the initial meeting with the client

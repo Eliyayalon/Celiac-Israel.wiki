@@ -6,7 +6,7 @@
 | ------------------------ | --------- | ------ | --------------- |
 | Failure to comply times  | High      | Medium | Set more times at week with the team |
 | One of the team members may not be available for a long time from personal reasons | Medium | Medium | Check with team members if they have plans during project time |
-| Difficulty in understanding the programming language  | Low      | High | * Investment in language learning * Explore the Internet *Ask for help if necessary |
+| Difficulty in understanding the programming language  | Low      | High | Investment in language learning, Explore the Internet, Ask for help if necessary |
 | Failure to comply times  | High      | Medium | Set more times at week with the team |
 | Failure to comply times  | High      | Medium | Set more times at week with the team |
 

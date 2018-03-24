@@ -3,6 +3,7 @@ we will use the Agile method, thus working in two-week etrations.
 
  (http://searchcio.techtarget.com/definition/Agile-project-management)
 ## A list of general and primary characteristics of our App
+
 ## Initial planning and evaluation
 ## Risk Management
 | Description of the risk  |probability| impact | Mitigation Plan |

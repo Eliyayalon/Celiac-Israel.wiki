@@ -39,5 +39,5 @@ The code will be shared using a GitHub system.
 Coding conventions according to JS conventions.
 ## use-case
 
-## comment
+* Note
 Note all  fields may be changed after the initial meeting with the client

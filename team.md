@@ -1,10 +1,10 @@
 ##  **Team members**
 * ***
-* [hallel davdian](https://github.com/hallel1)
-* yudit12
-* libikroizer
-* adielre
-* Eliyayalon
+*[Aallel Davdian](https://github.com/hallel1)
+*[Libi Kroizer](https://github.com/libikroizer)
+*[Adiel Reuven](https://github.com/adielre)
+*[Eliya aylon](https://github.com/Eliyayalon)
+*[Yehudit Perel](https://github.com/yudit12)
 
 ## **Team diversity** 
 ***

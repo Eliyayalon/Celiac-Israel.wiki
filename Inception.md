@@ -39,7 +39,7 @@ The code will be shared using a GitHub system.
 Coding conventions according to JS conventions.
 ## use-case
 
- <img src="https://drive.google.com/open?id=0B5do8kB_2K0qLVFoWnlGTlBrMUFSTlFmSnRtQV9WYVdCRzBV"/>
+ <img src="https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/use_case.jpg"/>
 
 * Note
 Note all  fields may be changed after the initial meeting with the client

@@ -7,6 +7,9 @@
 * [Eliya aylon](https://github.com/Eliyayalon)-female, 23 years old, lives in jerusalem
 * [Yehudit Perel](https://github.com/yudit12)-female,24 years old, lives in Psagot
 
+All members of the team completed 12 years of study, with a full matriculation certificate, and students in
+software engineering third year.
+
 ## **Team diversity** 
 ***
 Each team member grew up on different values and comes from a different religious backgrounds, 

@@ -1,2 +1,2 @@
-Welcome to the Celiac Association in Israel  
+Welcome to wiki of the Celiac Association in Israel  
 

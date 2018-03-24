@@ -30,7 +30,7 @@ we will use the Agile method, thus working in two-week etrations.
 <br>
 
 ## development enviroment
-we will develop your app using angular and SQL
+we will develop our app using angular and SQL
 ## Product Distribution
 The Product will be   distributed using firebase 
 ## Sharing code

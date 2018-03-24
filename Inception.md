@@ -1,4 +1,6 @@
 ## About the process 
+we will use the Agile method, thus working in two-week etrations.
+
 ## A list of general and primary characteristics of our App
 ## Initial planning and evaluation
 ## Risk Management

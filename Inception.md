@@ -8,6 +8,11 @@ we will use the Agile method, thus working in two-week etrations.
 * Will allow Rating and write opinions on restaurants by the app users
 
 ## Initial planning and evaluation
+* Insert a field to select a location
+* Add a selection field between the type of place: restaurant, hotel and shops
+* Add a field where the data will appear
+* Add algorithm that searches the database for the appropriate location and type
+
 ## Risk Management
 | Description of the risk  |probability| impact | Mitigation Plan |
 | ------------------------ | --------- | ------ | --------------- |

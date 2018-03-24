@@ -6,6 +6,8 @@ we will use the Agile method, thus working in two-week etrations.
 * An application that will supports all devices
 * Will allow search for restaurants that support Adjustment for a Celiac owners , based by name or location.
 * Will allow Rating and write opinions on restaurants by the app users
+* Allow user's app offer a new restaurants that are not in in database
+
 
 ## Initial planning and evaluation
 * Insert a field to select a location

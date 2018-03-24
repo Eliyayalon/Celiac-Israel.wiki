@@ -39,7 +39,7 @@ The code will be shared using a GitHub system.
 Coding conventions according to JS conventions.
 ## use-case
 
- <img align="right" src="https://drive.google.com/open?id=0B5do8kB_2K0qLVFoWnlGTlBrMUFSTlFmSnRtQV9WYVdCRzBV"/>
+ <img src="https://drive.google.com/open?id=0B5do8kB_2K0qLVFoWnlGTlBrMUFSTlFmSnRtQV9WYVdCRzBV"/>
 
 * Note
 Note all  fields may be changed after the initial meeting with the client

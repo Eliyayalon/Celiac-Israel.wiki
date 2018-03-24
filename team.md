@@ -2,15 +2,15 @@
 
 ***
 * [Hallel Davdian](https://github.com/hallel1)-female, 21 years old,soldier-student,lives in Ma'aleh Adumim
-* [Libi Kroizer](https://github.com/libikroizer)-female, 24 years old, engaged, live in jerusalem
-* [Adiel Reuven](https://github.com/adielre)- male,??years old, married, live in jerusalem
-* [Eliya aylon](https://github.com/Eliyayalon)-female, 23 years old, live in jerusalem
+* [Libi Kroizer](https://github.com/libikroizer)-female, 24 years old, engaged, lives in jerusalem
+* [Adiel Reuven](https://github.com/adielre)- male,27 years old, married, lives in jerusalem
+* [Eliya aylon](https://github.com/Eliyayalon)-female, 23 years old, lives in jerusalem
 * [Yehudit Perel](https://github.com/yudit12)-female,24 years old, lives in Psagot
 
 ## **Team diversity** 
 ***
-Each of ours the members came from a location  grow up on a different value, religion and culture. 
-this different background gives us the ability to override the project from all possible perspective and maximize is quality.
+Each team member grew up on different values and comes from a different religious backgrounds, 
+the diversity in the team is what gives us the ability to understand the project from all possible perspectives and maximize its quality.
 
 ## **Customer Identification**
 ***
@@ -21,14 +21,14 @@ this different background gives us the ability to override the project from all 
 
 ## **Additional stakeholders**
 ***
-app user: 
+App users: 
 people with celiac (counted as 30,000 pepole just in  Isreal!),
-Their friends and their family,
+Their friends and family,
 People with gluten sensitivity and people who avoid gluten for diet reasons.
 
 ## **Team values**
 ***
-We are responsible, highly motivated to this issue, Creative, think outside the box and Strive for excellence.
+We are responsible, highly motivated to this issue, creative, think outside the box and strive for excellence.
 
 ## **Code of Conduct **
 

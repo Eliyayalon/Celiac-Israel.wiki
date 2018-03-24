@@ -31,7 +31,8 @@ People with gluten sensitivity and people who avoid gluten for diet reasons.
 We are responsible, highly motivated to this issue, Creative, think outside the box and Strive for excellence.
 
 ## **Code of Conduct **
-# Our Pledge
+
+###  Our Pledge
 In the interest of fostering an open and welcoming environment, we as contributors and maintainers pledge to making participation in our project and our community a harassment-free experience for everyone, regardless of age, body size, disability, ethnicity, gender identity and expression, level of experience, nationality, personal appearance, race, religion, or sexual identity and orientation.
 
 #Our Standards

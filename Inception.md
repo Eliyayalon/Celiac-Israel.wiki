@@ -8,8 +8,8 @@
 | One of the team members may not be available for a long time from personal reasons | Medium | Medium | Check with team members if they have plans during project time |
 | Difficulty in understanding the programming language  | Low      | High | Investment in language learning, Explore the Internet, Ask for help if necessary |
 | Failure to add a place recognition element | High      | Medium | Explore the Internet, Ask for help if necessary Or think with the client about an idea to get around it|
-| Failure to comply times  | High      | Medium | Set more times at week with the team |
-
+| Arguments during work  | Low      | Medium | Keep the atmosphere good and respectful |
+||||
 <br>
 
 ##development enviroment

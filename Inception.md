@@ -9,10 +9,12 @@
 | Difficulty in understanding the programming language  | Low      | High | Investment in language learning, Explore the Internet, Ask for help if necessary |
 | Failure to add a place recognition element | High      | Medium | Explore the Internet, Ask for help if necessary Or think with the client about an idea to get around it|
 | Arguments during work  | Low      | Medium | Keep the atmosphere good and respectful |
-||||
+| Customer may change the requirements | Medium | Medium | Do with customer coordination expectations in crowded times  |
+| The product will not meet expectations | Low | Medium | Do with customer coordination expectations in crowded times  |
+
 <br>
 
-##development enviroment
+## development enviroment
 
 ## Product Distribution
 ## Sharing code

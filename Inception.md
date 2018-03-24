@@ -41,5 +41,5 @@ Coding conventions according to JS conventions.
 
  <img src="https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/use_case.jpg"/>
 
-* Note
-Note all  fields may be changed after the initial meeting with the client
+ 
+**Note** all  fields may be changed after the initial meeting with the client

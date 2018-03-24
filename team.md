@@ -33,4 +33,4 @@ We are responsible, highly motivated, Creative, think outside the box and Strive
 ***
 ## **Modes of communication planned**
 ***
-we have a whatsApp group, a chat at gitter,a phone numbers to call each others.
+We will participate in weekly meeting,use whatsApp group and a chat at gitter for getting full track of the progress   in the project.  

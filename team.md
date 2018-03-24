@@ -2,7 +2,7 @@
 * ***
 
 ***
-* [Hallel Davdian](https://github.com/hallel1)
+* [Hallel Davdian](https://github.com/hallel1)-21 years old,soldier-student
 * [Libi Kroizer](https://github.com/libikroizer)
 * [Adiel Reuven](https://github.com/adielre)
 * [Eliya aylon](https://github.com/Eliyayalon)
@@ -14,7 +14,10 @@ each of ours the members came from different religion,grow up in different locat
 
 ## **Customer Identification**
 ***
-The Customer is an organization called: The Celiac Association in Israel
+Name:The Celiac Association in Israel
+* contact-man:
+* phone:
+* Email:
 
 ## **Additional stakeholders**
 ***

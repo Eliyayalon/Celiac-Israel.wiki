@@ -23,4 +23,5 @@ we will use the Agile method, thus working in two-week etrations.
 ## Product Distribution
 ## Sharing code
 ## Coding conventions
+Coding conventions according to JS conventions.
 ## use-case

@@ -15,11 +15,15 @@
 # Use cases
 
 ### Actor & Stakeholer Table
-| Actor & Stakeholer | goals                                                                |                                                      
+| Actor              | goals                                                                |                                                      
 |--------------------|----------------------------------------------------------------------|
 | Data Base          | A DB of gluten free restaurants.                                     |                               
 | Admin              | Direct access to managers to edit and track the app.                 |                                   
-| user               | User usage, celiac patients to the application.                      |                                                 
+| user               | User usage, celiac patients to the application.                      |   
+|Stakeholer          |                                                                      |
+|--------------------|----------------------------------------------------------------------|
+|Investors           | App support and funding                                              |
+|The owners of the restaurant | Promoting and marketing their restaurant as an accessible place for celiac patients |                                                                                                                   
 
 ### Main Use-case Diagram
 

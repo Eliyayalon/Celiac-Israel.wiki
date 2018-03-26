@@ -47,6 +47,21 @@
 
 
 ### UC2
+| Name of the scenario |                                                                                |
+|----------------------|--------------------------------------------------------------------------------|
+| main actor           |                                                                                |
+| goals                |                                                                                |
+| Design scopes        |                                                                                |   
+|Stakeholders and interests|                                                                            |
+| Description          |                                                                                |
+| Trigger              |                                                                                |
+| pre conditions       |                                                                                |
+| Successful termination conditions |                                                                   |
+| Termination failure conditions |                                                                      |
+| A major success scenario |                                                                            |
+| Extensions           |                                                                                |
+| Alternative scenarios |                                                                               |
+          
 
 # User Stories
 

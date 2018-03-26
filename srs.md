@@ -29,7 +29,7 @@
 ### Main Use-case Diagram
 
 ### UC1
-| Name of the scenario |                                                                                |
+| Name of the scenario | Search for a restaurant by location                                            |                                 
 |----------------------|--------------------------------------------------------------------------------|
 | main actor           |                                                                                |
 | goals                |                                                                                |

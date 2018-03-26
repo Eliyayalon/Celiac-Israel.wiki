@@ -35,8 +35,8 @@
 | goals                | A Customer wants to find a restaurant that has gluten-free food nearby.        |                                                                      
 | Design scopes        | System, user                                                                   |   
 |Stakeholders and interests| Customer - look for a restaurant <br></br> The owner of the restaurant - marketing his restaurant |
-| Description          |                                                                                |
-| Trigger              |                                                                                |
+| Description          |                                                                                |                                     
+| Trigger              | The customer enters the application                                            |      
 | pre conditions       |                                                                                |
 | Successful termination conditions |                                                                   |
 | Termination failure conditions |                                                                      |

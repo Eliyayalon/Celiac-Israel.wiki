@@ -4,10 +4,10 @@
 
 # Introduction
 
-Goal
+## Goal
 
-Scope
+## Scope
 
-Glossary
+## Glossary
 
-Overview
+## Overview

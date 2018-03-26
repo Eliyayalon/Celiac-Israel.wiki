@@ -33,7 +33,13 @@
 |----------------------|--------------------------------------------------------------------------------|
 | main actor           |                                                                                |
 | goals                |                                                                                |
-| Design scopes        |                                                                                |                                                  
+| Design scopes        |                                                                                |   
+|Stakeholders and interests|                                                                            |
+| Description          |                                                                                |
+| Trigger              |                                                                                |
+| Prerequisites        |                                                                                |
+| Successful termination conditions |                                                                   |
+                                               
 
 
 ### UC2

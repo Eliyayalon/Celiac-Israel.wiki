@@ -21,7 +21,7 @@
 | Admin              | Direct access to managers to edit and track the app.                 |                                   
 | user               | User usage, celiac patients to the application.                      |   
 |Stakeholer          |                                                                      |
-|--------------------|----------------------------------------------------------------------|
+|                    |                                                                      |
 |Investors           | App support and funding                                              |
 |The owners of the restaurant | Promoting and marketing their restaurant as an accessible place for celiac patients |                                                                                                                   
 

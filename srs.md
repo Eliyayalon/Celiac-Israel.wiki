@@ -29,6 +29,12 @@
 ### Main Use-case Diagram
 
 ### UC1
+| Name of the scenario:                                                                                 |
+|-------------------------------------------------------------------------------------------------------|
+| main actor     |                                                                                      |
+| goals          |                                                                                      |
+| Design scopes  |                                                                                      |                                                  
+
 
 ### UC2
 

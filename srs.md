@@ -15,6 +15,11 @@
 # Use cases
 
 ### Actor & Stakeholer Table
+| Actor & Stakeholer | goals                                                                |                                                      
+|--------------------|----------------------------------------------------------------------|
+| Data Base          |                                                                      |
+| Admin              |                                                                      |
+| user               |                                                                      |
 
 ### Main Use-case Diagram
 

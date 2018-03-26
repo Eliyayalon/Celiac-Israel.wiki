@@ -31,10 +31,11 @@
 ### UC1
 | Name of the scenario | Search for a restaurant by location                                            |                                 
 |----------------------|--------------------------------------------------------------------------------|
-| main actor           |                                                                                |
-| goals                |                                                                                |
-| Design scopes        |                                                                                |   
-|Stakeholders and interests|                                                                            |
+| main actor           | Customer                                                                       |
+| goals                | A Customer wants to find a restaurant that has gluten-free food nearby.        |                                                                      
+| Design scopes        | System, user                                                                   |   
+|Stakeholders and interests| Customer - look for a restaurant
+The owner of the restaurant - marketing his restaurant                                                  |
 | Description          |                                                                                |
 | Trigger              |                                                                                |
 | pre conditions       |                                                                                |

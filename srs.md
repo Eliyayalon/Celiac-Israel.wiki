@@ -37,8 +37,12 @@
 |Stakeholders and interests|                                                                            |
 | Description          |                                                                                |
 | Trigger              |                                                                                |
-| Prerequisites        |                                                                                |
+| pre conditions       |                                                                                |
 | Successful termination conditions |                                                                   |
+| Termination failure conditions |                                                                      |
+| A major success scenario |                                                                            |
+| Extensions           |                                                                                |
+| Alternative scenarios |                                                                               |
                                                
 
 

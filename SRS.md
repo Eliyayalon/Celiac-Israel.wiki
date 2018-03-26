@@ -34,7 +34,7 @@
 | main actor           | Customer                                                                       |
 | goals                | A Customer wants to find a restaurant that has gluten-free food nearby.        |                                                                      
 | Design scopes        | System, user                                                                   |   
-|Stakeholders and interests| Customer - look for a restaurant </br> The owner of the restaurant - marketing his restaurant |
+|Stakeholders and interests| Customer - look for a restaurant <br></br> The owner of the restaurant - marketing his restaurant |
 | Description          |                                                                                |
 | Trigger              |                                                                                |
 | pre conditions       |                                                                                |

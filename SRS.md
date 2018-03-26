@@ -29,38 +29,38 @@
 ### Main Use-case Diagram
 
 ### UC1
-| Name of the scenario | Search for a restaurant by location                                            |                                 
-|----------------------|--------------------------------------------------------------------------------|
-| main actor           | Customer                                                                       |
-| goals                | A Customer wants to find a restaurant that has gluten-free food nearby.        |                                                                      
-| Design scopes        | System, user                                                                   |   
+| Name of the scenario | Search for a restaurant by location                                                           |                                 
+|----------------------|-----------------------------------------------------------------------------------------------|
+| main actor           | Customer                                                                                      |
+| goals                | A Customer wants to find a restaurant that has gluten-free food nearby.                       |                                                                      
+| Design scopes        | System, user                                                                                  |   
 |Stakeholders and interests| Customer - look for a restaurant <br></br> The owner of the restaurant - marketing his restaurant |
-| Description          |                                                                                |                                     
-| Trigger              | The customer enters the application                                            |      
-| pre conditions       |                                                                                |
-| Successful termination conditions |                                                                   |
-| Termination failure conditions |                                                                      |
-| A major success scenario |                                                                            |
-| Extensions           |                                                                                |
-| Alternative scenarios |                                                                               |
+| Description          |                                                                                               |                                     
+| Trigger              | The customer enters the application                                                           |      
+| pre conditions       |                                                                                               |
+| Successful termination conditions |                                                                                  |
+| Termination failure conditions |                                                                                     |
+| A major success scenario |                                                                                           |
+| Extensions           |                                                                                               |
+| Alternative scenarios |                                                                                              |
                                                
 
 
 ### UC2
-| Name of the scenario |                                                                                |
-|----------------------|--------------------------------------------------------------------------------|
-| main actor           |                                                                                |
-| goals                |                                                                                |
-| Design scopes        |                                                                                |   
-|Stakeholders and interests|                                                                            |
-| Description          |                                                                                |
-| Trigger              |                                                                                |
-| pre conditions       |                                                                                |
-| Successful termination conditions |                                                                   |
-| Termination failure conditions |                                                                      |
-| A major success scenario |                                                                            |
-| Extensions           |                                                                                |
-| Alternative scenarios |                                                                               |
+| Name of the scenario |                                                                                               |
+|----------------------|-----------------------------------------------------------------------------------------------|
+| main actor           |                                                                                               |
+| goals                |                                                                                               |
+| Design scopes        |                                                                                               |   
+|Stakeholders and interests|                                                                                           |
+| Description          |                                                                                               |
+| Trigger              |                                                                                               |
+| pre conditions       |                                                                                               |
+| Successful termination conditions |                                                                                  |
+| Termination failure conditions |                                                                                     |
+| A major success scenario |                                                                                           |
+| Extensions           |                                                                                               |
+| Alternative scenarios |                                                                                              |
           
 
 # User Stories

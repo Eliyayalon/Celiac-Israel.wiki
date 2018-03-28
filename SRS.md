@@ -83,6 +83,6 @@ our goal is to help celiac patients or anyone who wants to avoid gluten to find 
 ### Additional Requirements
 
 # User Interface Prototype
-![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/prototype.JPG?raw=true)
+![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/prototype.jpg?raw=true)
 
 # Requirements Table (optional)

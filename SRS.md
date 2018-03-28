@@ -83,6 +83,6 @@ our goal is to help celiac patients or anyone who wants to avoid gluten to find 
 ### Additional Requirements
 
 # User Interface Prototype
- [alt text]!(https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/prototype.JPG?raw=true)
+![project logo (this one for is taken from basecamp - a project management service)](https://www.klipfolio.com/sites/default/files/integrations/basecamp.png)
 
 # Requirements Table (optional)

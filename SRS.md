@@ -36,7 +36,7 @@ our goal is to help celiac patients or anyone who wants to avoid gluten to find 
 |The owners of the restaurant | Promoting and marketing their restaurant as an accessible place for celiac patients |                                                                                                                   
 
 ### Main Use-case Diagram
-
+![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Use%20Case.jpg)
 ### UC1
 | Name of the scenario | Search for a restaurant by location                                                           |                                 
 |----------------------|-----------------------------------------------------------------------------------------------|

@@ -37,7 +37,7 @@ The following document will display user cases, charts, risks, and prototypes.
 | Admin              | Direct access to managers to edit and track the app.                 |                                   
 | user               | User usage, celiac patients to the application.                      |  
 
-|Stakeholer          |                                                                      |
+|Stakeholer          | goals                                                                |
 |--------------------|----------------------------------------------------------------------|
 |Investors           | App support and funding                                              |
 |The owners of the restaurant | Promoting and marketing their restaurant as an accessible place for celiac patients |                                                                                                                   
@@ -80,7 +80,7 @@ The following document will display user cases, charts, risks, and prototypes.
           
 
 # User Stories
-| Story                | short description                                                           |                                                      
+|     | Story           | short description                                                          |                                                      
 |----------------------|-----------------------------------------------------------------------------|
 | US1 | insert data    | Customer will enter region, city, and category.                             |                                                                               
 | US2 | search by data | The app will show places that are matched to the search you're looking for. |                                                                                                        

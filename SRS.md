@@ -92,7 +92,8 @@ The following document will display user cases, charts, risks, and prototypes.
 For the Site: Laptop or desktop computer.<br></br>
 For the Application: SmartPhone.
 
-###  Software Requirements
+### Software Requirements
+Fiarebase (or ajur).<br></br> database.
 
 ### Additional Requirements
 

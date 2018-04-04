@@ -80,11 +80,11 @@ The following document will display user cases, charts, risks, and prototypes.
           
 
 # User Stories
-| Story                | short description                                                           |                                                      
-|----------------------|-----------------------------------------------------------------------------|
-| US1   insert data    | Customer will enter region, city, and category.                             |                                                                               
-| US2   search by data | The app will show places that are matched to the search you're looking for. |                                                                                                        
-| US3   select place   | The customer selects the place where he wants to eat and presented to him:Phone, restaurant site, location.|                                                                        
+|     | Story           | short description                                                           |                                                      
+|-----------------------|-----------------------------------------------------------------------------|
+| US1 | insert data     | Customer will enter region, city, and category.                             |                                                                               
+| US2 | search by data  | The app will show places that are matched to the search you're looking for. |                                                                                                        
+| US3 | select place    | The customer selects the place where he wants to eat and presented to him:Phone, restaurant site, location.|                                                                        
 
 # Other / Non-functioanl Requirements
 

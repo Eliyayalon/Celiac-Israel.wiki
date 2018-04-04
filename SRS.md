@@ -80,6 +80,11 @@ The following document will display user cases, charts, risks, and prototypes.
           
 
 # User Stories
+| Actor              | goals                                                                |                                                      
+|--------------------|----------------------------------------------------------------------|
+|                    |                                                                      |                               
+|                    |                                                                      |                                   
+|                    |                                                                      |  
 
 # Other / Non-functioanl Requirements
 

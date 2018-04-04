@@ -93,7 +93,7 @@ For the Site: Laptop or desktop computer.<br></br>
 For the Application: SmartPhone.
 
 ### Software Requirements
-Fiarebase (or ajur).<br></br> database.
+firebase (or ajur).<br></br> database.<br></br> google addres.
 
 ### Additional Requirements
 

@@ -96,6 +96,8 @@ For the Application: SmartPhone.
 firebase (or ajur).<br></br> database.<br></br> google addres.
 
 ### Additional Requirements
+1.The application should be user friendly.<br></br>
+2.The management interface rests-An edit option (add / remove restaurant) will be convenient for the manager.
 
 # User Interface Prototype
 ![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/prototype.jpg?raw=true)

@@ -87,7 +87,9 @@ The following document will display user cases, charts, risks, and prototypes.
 |-----|-----------------|-----------------------------------------------------------------------------|
 | US1 | insert data     | Customer will enter region, city, and category.                             |                                                                               
 | US2 | search by data  | The app will show places that are matched to the search you're looking for. |                                                                                                        
-| US3 | select place    | The customer selects the place where he wants to eat and presented to him:Phone, restaurant site, location.|                                                                        
+| US3 | select place    | The customer selects the place where he wants to eat and presented to him:Phone, restaurant site, location.| 
+| US4 | Add a restaurant| Add a restaurant to Database by recommendations.                            |
+| US5 | Remove restaurant| Remove a restaurant if it no longer meets the requirements.                |                                                                        
 
 # Other / Non-functioanl Requirements
 

@@ -16,9 +16,9 @@ our goal is to help celiac patients or anyone who wants to avoid gluten to find 
 
 
 ### Scope
-The system is a smartphone application designed to help celiac patients find restaurants that serve gluten-free food.
-In addition, we build a web application system designed to serve as a convenient management interface for an admin to add or remove a restaurant.
-Hardware: Computer / Smart Phone / Database.
+The system is a smartphone application designed to help celiac patients find restaurants that serve gluten-free food.<br></br>
+In addition, we build a web application system designed to serve as a convenient management interface for an admin to add or remove a restaurant.<br></br>
+Hardware: Computer / Smart Phone / Database.<br></br>
 Software: Workspace-angular.
 
 

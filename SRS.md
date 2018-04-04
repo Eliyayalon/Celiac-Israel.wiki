@@ -46,6 +46,7 @@ The following document will display user cases, charts, risks, and prototypes.
 ### application Use-case Diagram
 ![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Use%20Case.jpg)
 ### site Use-case Diagram
+![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Admin%20interface.jpg?raw=true)
 ### UC1
 | Name of the scenario | Search for a restaurant by location                                                           |                                 
 |----------------------|-----------------------------------------------------------------------------------------------|

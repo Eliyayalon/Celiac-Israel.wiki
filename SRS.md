@@ -40,9 +40,9 @@ our goal is to help celiac patients or anyone who wants to avoid gluten to find 
 ### UC1
 | Name of the scenario | Search for a restaurant by location                                                           |                                 
 |----------------------|-----------------------------------------------------------------------------------------------|
-| main actor           | Customer                                                                                      |
+| main actor           | Customer-A man looking for a restaurant                                                       |                               
 | goals                | A Customer wants to find a restaurant that has gluten-free food nearby.                       |                                                                      
-| Design scopes        | System, user                                                                                  |   
+| Design scopes        | The association's database, user                                                              |                       
 |Stakeholders and interests| Customer - look for a restaurant <br></br> The owner of the restaurant - marketing his restaurant |
 | Description          |                                                                                               |                                     
 | Trigger              | The customer enters the application                                                           |      

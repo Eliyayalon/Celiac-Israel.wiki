@@ -44,9 +44,9 @@ our goal is to help celiac patients or anyone who wants to avoid gluten to find 
 | goals                | A Customer wants to find a restaurant that has gluten-free food nearby.                       |                                                                      
 | Design scopes        | The association's database, user                                                              |                       
 |Stakeholders and interests| Customer - look for a restaurant <br></br> The owner of the restaurant - marketing his restaurant |
-| Description          |                                                                                               |                                     
+| Description          | Entering the application enter a region, a locality, and a category שnd press the search button.|                                                                                                                                 
 | Trigger              | The customer enters the application                                                           |      
-| pre conditions       |                                                                                               |
+| pre conditions       | Enters its location - to find restaurants in the area.                                        |                                                       
 | Successful termination conditions |                                                                                  |
 | Termination failure conditions |                                                                                     |
 | A major success scenario |                                                                                           |

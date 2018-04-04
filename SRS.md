@@ -47,7 +47,7 @@ our goal is to help celiac patients or anyone who wants to avoid gluten to find 
 | Description          | Entering the application enter a region, a locality, and a category שnd press the search button.|                                                                                                                                 
 | Trigger              | The customer enters the application                                                           |      
 | pre conditions       | Enters its location - to find restaurants in the area.                                        |                                                       
-| Successful termination conditions |                                                                                  |
+| Successful termination conditions | The customer comes to the restaurant And indeed the restaurant serves gluten-free food |                                                                                  
 | Termination failure conditions |                                                                                     |
 | A major success scenario |                                                                                           |
 | Extensions           |                                                                                               |

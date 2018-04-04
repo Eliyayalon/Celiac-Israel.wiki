@@ -66,11 +66,11 @@ The following document will display user cases, charts, risks, and prototypes.
 
 
 ### UC2
-| Name of the scenario |                                                                                               |
+| Name of the scenario | Add a restaurant                                                                              |                 
 |----------------------|-----------------------------------------------------------------------------------------------|
-| main actor           |                                                                                               |
-| goals                |                                                                                               |
-| Design scopes        |                                                                                               |   
+| main actor           | Admin                                                                                         |
+| goals                | The manager wants to add a new restaurant that serving gluten-free food.                      |                                                                                               
+| Design scopes        | Admin, The association's database.                                                            |                                
 |Stakeholders and interests|                                                                                           |
 | Description          |                                                                                               |
 | Trigger              |                                                                                               |

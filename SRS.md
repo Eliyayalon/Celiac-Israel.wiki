@@ -20,6 +20,7 @@ our goal is to help celiac patients or anyone who wants to avoid gluten to find 
 ### Glossary
 
 ### Overview
+The following document will display user cases, charts, risks, and prototypes.
 
 # Use cases
 

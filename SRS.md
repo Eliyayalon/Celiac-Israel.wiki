@@ -105,6 +105,9 @@ firebase (or ajur).<br></br> database.<br></br> google addres.
 2.The management interface rests-An edit option (add / remove restaurant) will be convenient for the manager.
 
 # User Interface Prototype
+### Application interface
 ![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/prototype.jpg?raw=true)
+### Admin interface
+![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/prototypeAdmin.jpg?raw=true)
 
 # Requirements Table (optional)

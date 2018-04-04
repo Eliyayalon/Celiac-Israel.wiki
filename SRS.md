@@ -48,8 +48,8 @@ our goal is to help celiac patients or anyone who wants to avoid gluten to find 
 | Trigger              | The customer enters the application                                                           |      
 | pre conditions       | Enters its location - to find restaurants in the area.                                        |                                                       
 | Successful termination conditions | The customer comes to the restaurant And indeed the restaurant serves gluten-free food |                                                                                  
-| Termination failure conditions |                                                                                     |
-| A major success scenario |                                                                                           |
+| Termination failure conditions | The location given to the restaurant is incorrect or the restaurant is not accessible|                                                                                     
+| A major success scenario | 1. The system displays a main screen with catalog and search option. <br></br> 2. The customer enters the desired position. <br></br> 3. The system shows adjustments with locations. <br></br> 4. The customer chooses a match. <br></br> 5. The system allows access: to the site, receipt of a telephone number and address.|                                                                                           
 | Extensions           |                                                                                               |
 | Alternative scenarios |                                                                                              |
                                                

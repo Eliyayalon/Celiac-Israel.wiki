@@ -43,9 +43,9 @@ The following document will display user cases, charts, risks, and prototypes.
 |The owners of the restaurant | Promoting and marketing their restaurant as an accessible place for celiac patients |                                                                                                                   
 
 ### Main Use-case Diagram
-### Main Use-case Diagram
+### application Use-case Diagram
 ![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Use%20Case.jpg)
-### site Diagram
+### site Use-case Diagram
 ### UC1
 | Name of the scenario | Search for a restaurant by location                                                           |                                 
 |----------------------|-----------------------------------------------------------------------------------------------|

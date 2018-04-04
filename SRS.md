@@ -88,11 +88,11 @@ The following document will display user cases, charts, risks, and prototypes.
 
 # Other / Non-functioanl Requirements
 
-### Environmental Requirements
+### Hardware Requirements
 For the Site: Laptop or desktop computer.<br></br>
 For the Application: SmartPhone.
 
-### Hardware Requirements
+###  Software Requirements
 
 ### Additional Requirements
 

@@ -80,11 +80,11 @@ The following document will display user cases, charts, risks, and prototypes.
           
 
 # User Stories
-| Story              | short description                                                                |                                                      
-|--------------------|----------------------------------------------------------------------|
-|                    |                                                                      |                               
-|                    |                                                                      |                                   
-|                    |                                                                      |  
+| Story               | short description                                                    |                                                      
+|-------------------- |----------------------------------------------------------------------|
+| US1 |               |                                                                      |                               
+| US2 |               |                                                                      |                                   
+| US3 |               |                                                                      |  
 
 # Other / Non-functioanl Requirements
 

@@ -104,8 +104,8 @@ The following document will display:
 | A major success scenario | 1. The system displays a main screen with a login option.<br></br>2. An app administrator logs in.<br></br>3. Entering the database.<br></br>4. Adding a restaurant and entering data.<br></br>5. Get approval that the restaurant has been successfully added. | 
 
                                                                                         
-| Extensions           | The restaurant was not added to a database or added with incorrect information. |                                                                                           
-| Alternative scenarios | The admin wants to update or delete a particular restaurant from the database. |                                                                                         
+| Extensions            | The restaurant was not added to a database or added with incorrect information. |                                                                                           
+| Alternative scenarios | The admin wants to update or delete a particular restaurant from the database.  |                                                                                         
           
 
 # User Stories

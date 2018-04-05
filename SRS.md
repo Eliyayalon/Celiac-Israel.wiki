@@ -95,10 +95,10 @@ The following document will display:
 | main actor           | Admin                                                                                         |
 | goals                | The manager wants to add a new restaurant that serving gluten-free food.                      |                                                                                               
 | Design scopes        | Admin, The association's database.                                                            |                                
-|Stakeholders and interests|                                                                                           |
-| Description          |                                                                                               |
+|Stakeholders and interests| Managers                                                                                          |
+| Description          |                                                                                   |
 | Trigger              |                                                                                               |
-| pre conditions       |                                                                                               |
+| pre conditions       | Account for admin                                                                                          |
 | Successful termination conditions |                                                                                  |
 | Termination failure conditions |                                                                                     |
 | A major success scenario |                                                                                           |

@@ -95,15 +95,19 @@ The following document will display:
 | main actor           | Admin                                                                                         |
 | goals                | The manager wants to add a new restaurant that serving gluten-free food.                      |                                                                                               
 | Design scopes        | Admin, The association's database.                                                            |                                
-|Stakeholders and interests| Managers                                                                                          |
-| Description          |                                                                                   |
-| Trigger              |                                                                                               |
-| pre conditions       | Account for admin                                                                                          |
-| Successful termination conditions |                                                                                  |
-| Termination failure conditions |                                                                                     |
-| A major success scenario |                                                                                           |
-| Extensions           |                                                                                               |
-| Alternative scenarios |                                                                                              |
+|Stakeholders and interests| Managers of the association - ongoing management of the application, Possibility of adding restaurants when needed.|
+| Description          |  User or admin who uses the application, wants to add a restaurant that does not exist in the database, user can offer a new resturant and wait for the manager's approval.                                                                                |
+| Trigger              | There is no requested restaurant in the existing database.                                                                                            |
+| pre conditions       | Admin login, entry to app database and verification that this is indeed a restaurant offering food for celiac patients.                                                                                        |
+| Successful termination conditions | The new restaurant was successfully added.                                                                                 |
+| Termination failure conditions | The restaurant was not added to the database or the data entered was incorrect.                                                                                    |
+| A major success scenario | 1. The system displays a main screen with a login option.
+2. An app administrator logs in.
+3. Entering the database.
+4. Adding a restaurant and entering data.
+5. Get approval that the restaurant has been successfully added.                                                                                          |
+| Extensions           | The restaurant was not added to a database or added with incorrect information.                                                                                           |
+| Alternative scenarios | The admin wants to update or delete a particular restaurant from the database.                                                                                         |
           
 
 # User Stories

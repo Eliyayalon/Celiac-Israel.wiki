@@ -11,15 +11,16 @@
 ### Prototype & Risk Status
 [SRS Review Summary](https://github.com/Eliyayalon/Celiac-Israel/wiki/SRS-Review-Summary)
 
-# Introduction
+### Introduction
 
-### Goal
 Celiac disease is a serious autoimmune disorder that can occur in genetically predisposed people where the ingestion of gluten leads to damage in the small intestine. It is estimated to affect 1 in 100 people worldwide. Two and one-half million Americans are undiagnosed and are at risk for long-term health complications.
 
 Currently, the only treatment for celiac disease is lifelong adherence to a strict gluten-free diet. People living gluten-free must avoid foods with wheat, rye and barley, such as bread and beer. Ingesting small amounts of gluten, like crumbs from a cutting board or toaster, can trigger small intestine damage.
 
 Over the years, the Celiac Association in Israel has created many tools to provide services for celiac patients, in order to ensure that celiac patients in Israel will be diagnosed, treated and will anjoy a safe gluten-free diet at every stop of their lives.
 
+
+### Goal
 We're currently focusing on creating an app to map restaurants with a gluten-free menu based on location.
 our goal is to help celiac patients or anyone who wants to avoid gluten to find restaurants more easily and enjoy a more pleasant search for a place to eat. The application will support all cell phones.the app will connect to the database to which the association's website is connected
 

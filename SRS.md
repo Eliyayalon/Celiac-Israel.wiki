@@ -43,7 +43,13 @@ Software: Workspace-angular.
 
 
 ### Overview
-The following document will display user cases, charts, risks, and prototypes.
+
+The following document will display:
+* Use-Case diagrams
+* User Stories
+* risks
+* Other / Non-functioanl Requirements
+* User Interface Prototype
 
 # Use cases
 

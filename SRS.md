@@ -34,6 +34,13 @@ Software: Workspace-angular.
 
 
 ### Glossary
+|  |Term                 | Description                                                                                   |                                                      
+|--|-------------------- |-----------------------------------------------------------------------------------------------|
+|1 | user                |people with celiac,People with gluten sensitivity and people who avoid gluten for diet reasons |  
+|2 |Admin                |  Directors of the celiac association, have access to managers to edit and track the app.      |                                                                    
+|3 | mediator            | Software that is responsible for communication between the user ,administrator and the database 
+                            for preventing user access to a database                                                        |  
+
 
 ### Overview
 The following document will display user cases, charts, risks, and prototypes.

@@ -85,9 +85,10 @@ The following document will display:
 | Successful termination conditions | The customer comes to the restaurant And indeed the restaurant serves gluten-free food |                                                                                  
 | Termination failure conditions | The location given to the restaurant is incorrect or the restaurant is not accessible|                                                                                     
 | A major success scenario | 1. The system displays a main screen with catalog and search option. <br></br> 2. The customer enters the desired position. <br></br> 3. The system shows adjustments with locations. <br></br> 4. The customer chooses a match. <br></br> 5. The system allows access: to the site, receipt of a telephone number and address.|                                                                                           
-|||
-|||                                                   
-                                               
+|Extensions|The system does not display correct locations, does not display restaurants at all, or in the database there are restaurants that are not accessible with gluten-free food.|
+|Alternative scenarios| Go into the app and search by mobile location (GPS) |                                                   
+                                                   
+                                     
 
 
 ### UC2

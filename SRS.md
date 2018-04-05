@@ -66,6 +66,7 @@ The following document will display:
 |The owners of the restaurant | Promoting and marketing their restaurant as an accessible place for celiac patients |                                                                                                                   
 
 ### Main Use-case Diagram
+![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Use%20Case%20Mediation.png)
 ### application Use-case Diagram
 ![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Use%20Case.jpg)
 ### site Use-case Diagram

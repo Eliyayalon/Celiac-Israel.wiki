@@ -1,6 +1,7 @@
 # SRS - Software Requirements Specification
 ### Project Information
 🔹 Name: Celiac-Israel
+</br>
 🔹 Team:
 *  Hallel Davdian-female
 *  Libi Kroizer-female

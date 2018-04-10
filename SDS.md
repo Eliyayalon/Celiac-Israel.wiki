@@ -13,6 +13,13 @@ This document will describe the system architecture and design of our project Th
 In this document you will find several diagrams:  Class diagram and state chart.
 
 ## Main Product Features & Capabilities
+### Admin application
+| Capability |Description | Risk level |
+|------------|------------|------------|
+| 1 | ... | ... |
+| 2 | ... | ... |
+### user application
+
 
 ### Related Documentation
 * [Risk Management](https://github.com/Eliyayalon/Celiac-Israel/wiki/Inception#risk-management)

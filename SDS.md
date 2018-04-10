@@ -1,3 +1,3 @@
 # SDS - Software Design Specification
 ## Introduction Document Goals
-This document will describe the system architecture.
+This document will describe the system architecture and design of our project This document will provide several views of the system's design in order to facilitate communication and understanding of the system. It intends to capture and convey the significant architectural and design decisions that have been made for this project.

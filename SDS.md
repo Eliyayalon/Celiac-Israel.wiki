@@ -40,3 +40,4 @@ In this document you will find several diagrams:  Class diagram and state chart.
 ### Statechart Digram: User
 
 ### Statechart Digram: Admin
+![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Admin%20StateChart.jpg?raw=true)

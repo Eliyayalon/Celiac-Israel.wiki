@@ -31,7 +31,7 @@ In this document you will find several diagrams:  Class diagram and state chart.
 * [user manual](https://github.com/Eliyayalon/Celiac-Israel/wiki/User-Manual)
 ## UML Modeling
 ### Class Diagram
-
+![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/classDiagram.jpg?raw=true)
 ### CRC Cards
 ![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/CRC.PNG?raw=true)
 

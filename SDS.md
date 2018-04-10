@@ -37,7 +37,7 @@ In this document you will find several diagrams:  Class diagram and state chart.
 
 ### Sequence Diagram: User
 ### Sequence Diagram: Admin
-
+![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/AdminSequenceDiagram.jpg?raw=true)
 ### Statechart Digram: User
 ![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/User%20stateChart.jpg?raw=true)
 ### Statechart Digram: Admin

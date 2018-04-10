@@ -34,8 +34,8 @@ In this document you will find several diagrams:  Class diagram and state chart.
 ![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/classDiagram.jpg?raw=true)
 ### CRC Cards
 ![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/CRC.PNG?raw=true)
-
 ### Sequence Diagram: User
+![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/UserSequenceDiagrame.jpg?raw=true)
 ### Sequence Diagram: Admin
 ![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/AdminSequenceDiagram.jpg?raw=true)
 ### Statechart Digram: User

@@ -19,6 +19,10 @@ In this document you will find several diagrams:  Class diagram and state chart.
 | 1 |login| the admin need to be able to connect to the system with their permissions for getting fully track and management of the app data|
 | 2 |  data management |the system allow adding , remove or edit data of wanted restaurant |
 ### user application
+| | Capability |Description | Risk level |
+|-|-----------|------------|------------|
+| 1 |finding restaurant |the system Supports finding restaurant by entering wanted place or by device location|
+| 2 |  filtering option |the system will support filtering places by options that the user selections |
 
 
 ### Related Documentation

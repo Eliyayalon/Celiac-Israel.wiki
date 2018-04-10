@@ -14,8 +14,8 @@ In this document you will find several diagrams:  Class diagram and state chart.
 
 ## Main Product Features & Capabilities
 ### Admin application
-| Capability |Description | Risk level |
-|------------|------------|------------|
+|| Capability |Description | Risk level |
+|-|-----------|------------|------------|
 | 1 |login| the admin need to be able to connect to the system with their permissions for getting fully track and management of the data|
 | 2 | ... | ... |
 ### user application

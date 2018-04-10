@@ -17,3 +17,4 @@ In this document you will find several diagrams:  Class diagram and state chart.
 ### Related Documentation
 * [Risk Management](https://github.com/Eliyayalon/Celiac-Israel/wiki/Inception#risk-management)
 * [user manual](https://github.com/Eliyayalon/Celiac-Israel/wiki/User-Manual)
+## UML Modeling

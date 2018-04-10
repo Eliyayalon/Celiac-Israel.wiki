@@ -3,10 +3,10 @@
 🔹 Name: Celiac-Israel
 <br></br>
 🔹 Team:
-*  Hallel Davdian-female
-*  Libi Kroizer-female
-*  Adiel Reuven- male
-*  Eliya aylon-female
+*  Hallel Davdian
+*  Libi Kroizer
+*  Adiel Reuven
+*  Eliya aylon
 *  Yehudit Perel
 ### Prototype & Risk Status
 [SRS Review Summary](https://github.com/Eliyayalon/Celiac-Israel/wiki/SRS-Review-Summary)

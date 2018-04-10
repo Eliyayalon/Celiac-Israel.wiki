@@ -36,3 +36,7 @@ In this document you will find several diagrams:  Class diagram and state chart.
 ![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/CRC.PNG?raw=true)
 
 ### Sequence Diagram
+
+### Statechart Digram: User
+
+### Statechart Digram: Admin

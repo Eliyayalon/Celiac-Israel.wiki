@@ -7,9 +7,10 @@ This document will describe the system architecture and design of our project Th
 * Handling non-functional requirements (constraints)
 * Responding to risks
 * split the tasks of the implementation between team members.
-* Save coding cumbersome
-* Realizing preparation clearly code
-* helps us Management - understand the amount of work and track the progress
+* Save coding cumbersome.
+* Realizing preparation clearly code.
+* helps us Management - understand the amount of work and track the progress.
+
 In this document you will find several diagrams:  Class diagram and state chart.
 
 ## Main Product Features & Capabilities

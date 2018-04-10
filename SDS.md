@@ -2,7 +2,6 @@
 ## Introduction Document Goals
 This document will describe the system architecture and design of our project This document will provide several views of the system's design in order to
 * Preparation for the realization of our software.
-* capture and convey the significant architectural and design decisions that have been made for this project
 * Checking correctness of software design.
 * Handling non-functional requirements (constraints)
 * Responding to risks

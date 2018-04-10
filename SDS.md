@@ -13,3 +13,5 @@ This document will describe the system architecture and design of our project Th
 In this document you will find several diagrams:  Class diagram and state chart.
 
 ## Main Product Features & Capabilities
+
+### Related Documentation

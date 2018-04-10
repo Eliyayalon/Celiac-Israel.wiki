@@ -39,7 +39,7 @@ Software: Workspace-angular.
 |1 | user                | The audience for which the application meant to- people with celiac,People with gluten sensitivity and people who avoid gluten for diet reasons |  
 |2 |admin                |  Directors of the celiac association, have access to managers to edit and track the app.      |                                                                    
 |3 | mediator            | Software that is responsible for communication between the user ,administrator and the databasefor preventing user access to a database| 
-|4|category|the general class that from it extend the following class: restaurant, hotel and shop. **for now** we are focuses in restaurant|
+|4|category|the general class that from it extend the following class: restaurant, hotel and shop. **for now** we are focuses in restaurant only|
                                                                                    
 
 

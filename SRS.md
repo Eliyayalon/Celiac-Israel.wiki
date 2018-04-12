@@ -135,6 +135,6 @@ firebase (or ajur).<br></br> database.<br></br> google addres.
 ### Application interface
 ![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/prototype.jpg?raw=true)
 ### Admin interface
-![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Admin%20Use%20Case.jpg?raw=true)
+![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/prototypeAdmin.jpg?raw=true)
 
 # Requirements Table (optional)

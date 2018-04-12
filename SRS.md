@@ -70,7 +70,7 @@ The following document will display:
 ### application Use-case Diagram
 ![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Use%20Case.jpg)
 ### site Use-case Diagram
-![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Admin%20interface.jpg?raw=true)
+![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Admin%20Use%20Case.jpg?raw=true)
 ### mediator Use-case Diagram
 ![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Use%20Case%20Mediation.png)
 ### UC1

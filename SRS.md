@@ -37,7 +37,8 @@ the server side managing the database in the firebase.<br></br>
 
 
 The system will be able to display the address of the restauran that has been manually entered in Google Maps and link the user to the restaurant's website.<br></br>
-The app will allow filtering by the categories provided ([see link:](https://github.com/Eliyayalon/Celiac-Israel/wiki/SDS#persistence))
+The app will allow filtering by the categories that provided ([see categories](https://github.com/Eliyayalon/Celiac-Israel/wiki/SDS#persistence)).<br></br>
+In the future, we may search for a restaurant based on the device's current location (GPS).
 
 
 Hardware: Computer / Smart Phone / Database.<br></br>

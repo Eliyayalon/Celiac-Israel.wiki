@@ -54,5 +54,5 @@ We'll create the database using a mongo.
 The admin interface (web site)  and user interface (app) will extract data from the DataBase.
 ![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/dataBaseDiagram.jpg?raw=true)
 **NOTE:** The class diagram describes the list of all wanted feature by the customer , in the system. 
-We are now focusing only on restaurants רequirements.
+We are now focusing only on restaurants requirements.
 

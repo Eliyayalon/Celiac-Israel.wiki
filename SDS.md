@@ -49,4 +49,6 @@ In this document you will find several diagrams:  Class diagram and state chart.
 ![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Admin%20StateChart.jpg?raw=true)
 
 ## Persistence:
+The application's data will be stored in the DataBase that we will create on the firebase server.
+We'll create the database using a mongo.
 ![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/dataBaseDiagram.jpg?raw=true)

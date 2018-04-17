@@ -49,3 +49,4 @@ In this document you will find several diagrams:  Class diagram and state chart.
 ![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Admin%20StateChart.jpg?raw=true)
 
 ## Persistence:
+![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/dataBaseDiagram.jpg?raw=true)

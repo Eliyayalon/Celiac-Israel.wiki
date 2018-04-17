@@ -47,3 +47,5 @@ In this document you will find several diagrams:  Class diagram and state chart.
 ![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/User%20stateChart.jpg?raw=true)
 ### Statechart Digram: Admin
 ![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Admin%20StateChart.jpg?raw=true)
+
+## Persistence:

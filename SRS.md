@@ -6,7 +6,7 @@
 *  Hallel Davdian
 *  Libi Kroizer
 *  Adiel Reuven
-*  Eliya aylon
+*  Eliya Ayalon
 *  Yehudit Perel
 ### Prototype & Risk Status
 [SRS Review Summary](https://github.com/Eliyayalon/Celiac-Israel/wiki/SRS-Review-Summary)

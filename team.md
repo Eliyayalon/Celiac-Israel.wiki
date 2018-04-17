@@ -4,7 +4,7 @@
 * [Hallel Davdian](https://github.com/hallel1)-female, 21 years old,soldier-student,lives in Ma'aleh Adumim
 * [Libi Kroizer](https://github.com/libikroizer)-female, 24 years old, engaged, lives in jerusalem
 * [Adiel Reuven](https://github.com/adielre)- male,27 years old, married, lives in jerusalem
-* [Eliya aylon](https://github.com/Eliyayalon)-female, 23 years old, lives in jerusalem
+* [Eliya Ayalon](https://github.com/Eliyayalon)-female, 23 years old, lives in jerusalem
 * [Yehudit Perel](https://github.com/yudit12)-female,24 years old, lives in Psagot
 
 All members of the team completed 12 years of study, with a full matriculation certificate, and students in

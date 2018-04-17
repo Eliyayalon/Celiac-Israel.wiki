@@ -24,8 +24,8 @@ In this document you will find several diagrams:  Class diagram and state chart.
 | 1 |finding restaurant |the system Supports finding restaurant by entering wanted place or location| low |
 | 2 |  filtering options |the system will support filtering places by options that the user can check | high |
 | 3 | Shows the coordinates of restaurants on a map |the system will work with Google Address and can open Google Maps on customer device by choice | low |
-| 4 | GPS |               | high |
-| 5 | google address  |        | low |
+| 4 | device location | Shows the location of the restaurant by device location | high |
+| 5 | google address  | Will see the location of the restaurant on the maps | low |
 
 
 ### Related Documentation

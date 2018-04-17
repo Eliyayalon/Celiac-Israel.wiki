@@ -60,7 +60,8 @@ We are now focusing only on restaurants requirements.
 1.security - The information stored in the database will be secure through services provided by firebase.  
 2.speed - 
 * The speed between page transition will be a quarter of a second.
-* The system will disconnect after 10 minutes without using the administrator interface.
+* The system will disconnect after 10 minutes without using the administrator interface. 
+
 3.availability - The user application will be available permanently without the need to register in advance.
 4.Mobility - The system is a web interface that will be compatible with all platforms (such as Android and iPhone).
 5.Usefulness - The system will support the Hebrew language and will be suitable for people with a basic computer background.

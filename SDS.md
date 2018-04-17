@@ -18,6 +18,7 @@ In this document you will find several diagrams:  Class diagram and state chart.
 |-|-----------|------------|------------|
 | 1 |login| the admin needs to be able to connect to the system with their permissions for getting fully track and management of the app data| low |
 | 2 |  data management |the system allows to add, remove or edit data of wanted restaurant | low |
+| 3 | Statistics | Distribution of data, halves, follow-ups after visitors| high |
 ### user application
 | | Capability |Description | Risk level |
 |-|-----------|------------|------------|
@@ -26,6 +27,8 @@ In this document you will find several diagrams:  Class diagram and state chart.
 | 3 | Shows the coordinates of restaurants on a map |the system will work with Google Address and can open Google Maps on customer device by choice | low |
 | 4 | device location | Shows the location of the restaurant by device location | high |
 | 5 | google address  | Will see the location of the restaurant on the maps | low |
+| 6 | Comments and Ratings | Customers can rate and comment on the restaurant experience | high |
+
 
 
 ### Related Documentation

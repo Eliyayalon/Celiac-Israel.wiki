@@ -71,8 +71,7 @@ The following document will display:
 ![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Use%20Case.jpg)
 ### site Use-case Diagram
 ![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Admin%20Use%20Case.jpg?raw=true)
-### mediator Use-case Diagram
-![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Use%20Case%20Mediation.png)
+
 ### UC1
 | Name of the scenario | Search for a restaurant by location                                                           |                                 
 |----------------------|-----------------------------------------------------------------------------------------------|

@@ -58,6 +58,7 @@ We are now focusing only on restaurants requirements.
 
 ## Non-functional Requirements:
 1.**security** - The information stored in the database will be secure through services provided by firebase.  
+
 2.**speed** - 
 * The speed between page transition will be a quarter of a second.
 * The system will disconnect after 10 minutes without using the administrator interface. 

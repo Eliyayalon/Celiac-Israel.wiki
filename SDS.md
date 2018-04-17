@@ -51,4 +51,8 @@ In this document you will find several diagrams:  Class diagram and state chart.
 ## Persistence:
 The application's data will be stored in the DataBase that we will create on the firebase server.
 We'll create the database using a mongo.
+The admin interface (web site)  and user interface (app) will extract data from the DataBase.
 ![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/dataBaseDiagram.jpg?raw=true)
+**NOTE:** The class diagram describes the list of all wanted feature by the customer , in the system. 
+We are now focusing only on restaurants רequirements.
+

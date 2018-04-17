@@ -15,6 +15,12 @@ https://github.com/Eliyayalon/Celiac-Israel/projects/2
 # Documentation
 ## prototype:
 
+# User Interface Prototype
+### Application interface
+![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/prototype.jpg?raw=true)
+### Admin interface Prototype
+![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/prototypeAdmin.jpg?raw=true)
+
 # Documentation of Relevant links
 User Manual
 

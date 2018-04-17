@@ -26,20 +26,13 @@ our goal is to help celiac patients or anyone who wants to avoid gluten to find 
 
 
 ### Scope
-Our system designed to help celiac patients find restaurants that serve gluten-free food.
-
-The system will be a web application that is based on a client-server model.
-
-the client side divied to two part:
-
-1.Admin web application - which is the admins can edit and track the applications data:
-
-add, remove and update restaurants information on the database. The system will require admin's login.  
-
-2.User application - smartphone app that will be used by customers suffering from allergies to gluten. 
-
-the server side managing the database in the firebase.
-
+Our system designed to help celiac patients find restaurants that serve gluten-free food.<br></br>
+The system will be a web application that is based on a client-server model.<br></br>
+the client side divied to two part:<br></br>
+1.Admin web application - which is the admins can edit and track the applications data:<br></br>
+add, remove and update restaurants information on the database. The system will require admin's login. <br></br> 
+2.User application - smartphone app that will be used by customers suffering from allergies to gluten. <br></br>
+the server side managing the database in the firebase.<br></br>
 
 
 Hardware: Computer / Smart Phone / Database.<br></br>

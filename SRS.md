@@ -124,7 +124,7 @@ For the Site: Laptop or desktop computer.<br></br>
 For the Application: SmartPhone.
 
 ### Software Requirements
-firebase (or ajur).<br></br> database.<br></br> google addres.
+firebase .<br></br> database.<br></br> google addres.
 
 ### Additional Requirements
 1.The application should be user friendly.<br></br>

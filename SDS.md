@@ -16,14 +16,14 @@ In this document you will find several diagrams:  Class diagram and state chart.
 ### Admin application
 | | Capability |Description | Risk level |
 |-|-----------|------------|------------|
-| 1 |login| the admin needs to be able to connect to the system with their permissions for getting fully track and management of the app data|
-| 2 |  data management |the system allows to add, remove or edit data of wanted restaurant |
+| 1 |login| the admin needs to be able to connect to the system with their permissions for getting fully track and management of the app data| low |
+| 2 |  data management |the system allows to add, remove or edit data of wanted restaurant | low |
 ### user application
 | | Capability |Description | Risk level |
 |-|-----------|------------|------------|
-| 1 |finding restaurant |the system Supports finding restaurant by entering wanted place or location|
-| 2 |  filtering options |the system will support filtering places by options that the user can check |
-| 3 | Shows the coordinates of restaurants on a map |the system will work with Google Address and can open Google Maps on customer device by choice |
+| 1 |finding restaurant |the system Supports finding restaurant by entering wanted place or location| low |
+| 2 |  filtering options |the system will support filtering places by options that the user can check | high |
+| 3 | Shows the coordinates of restaurants on a map |the system will work with Google Address and can open Google Maps on customer device by choice | low |
 | 4 | GPS |               | high |
 | 5 | google address  |        | low |
 

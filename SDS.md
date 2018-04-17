@@ -56,3 +56,6 @@ The admin interface (web site)  and user interface (app) will extract data from 
 **NOTE:** The class diagram describes the list of all wanted feature by the customer , in the system. 
 We are now focusing only on restaurants requirements.
 
+## Non-functional Requirements:
+
+

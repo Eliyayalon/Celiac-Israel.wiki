@@ -2,14 +2,16 @@
 
 ## Iteration 0 - Zero Feature Release
 ## Iteration Goal
-The first iteration focuses on the administrative organization and infrastructure without product supply. The ZFR contains:
-1.List of User Stories that are sorted by the customer needs and divided by rounds.
-2.Exploring the necessary development tools: 
-*  Display Prototype.
-*  Start using the version control system.
-*  Preliminary.
-documentation.
-The first round will be designed in the Scrum method.
+The first iteration focuses on the administrative organization and infrastructure without product supply.<br/> 
+The ZFR contains:
+<br/>
+1. List of User Stories that are sorted by the customer needs and divided by rounds.<br/>
+2. Exploring the necessary development tools: <br/>
+*  Display Prototype.<br/>
+*  Start using the version control system.<br/>
+*  Preliminary.<br/>
+3. documentation.<br/>
+4. The first round will be esigned in the Scrum method.<br/>
 ZFR document describes which missions we already did and which missions we need to do.
 
 ## The document include:

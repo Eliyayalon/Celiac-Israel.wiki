@@ -2,7 +2,15 @@
 
 ## Iteration 0 - Zero Feature Release
 ## Iteration Goal
-This ZFR document describes which missions we done already and which missions we to do in the future with the priority of each issue. It's help us to understand what is the bugs in our project,in which state we are and about what we need to focus on in order to be able finish our job.
+The first iteration focuses on the administrative organization and infrastructure without product supply. The ZFR contains:
+1.List of User Stories that are sorted by the customer needs and divided by rounds.
+2.Exploring the necessary development tools: 
+*  Display Prototype.
+*  Start using the version control system.
+*  Preliminary.
+documentation.
+The first round will be designed in the Scrum method.
+ZFR document describes which missions we already did and which missions we need to do.
 
 ## The document include:
 List the User Stories sorted by customer needs and divided by rounds

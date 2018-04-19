@@ -7,9 +7,9 @@ The ZFR contains:
 <br/>
 1. List of User Stories that are sorted by the customer needs and divided by rounds.<br/>
 2. Exploring the necessary development tools: <br/>
-*  Display Prototype.<br/>
-*  Start using the version control system.<br/>
-*  Preliminary.<br/>
+  *  Display Prototype.<br/>
+  *  Start using the version control system.<br/>
+  *  Preliminary.<br/>
 3. documentation.<br/>
 4. The first round will be esigned in the Scrum method.<br/>
 ZFR document describes which missions we already did and which missions we need to do.

@@ -1,1 +1,15 @@
-empty for now
+## Overview
+
+The app will provide information about gluten-free food according to the location chosen by the user<br/>
+The following steps will show you how to setup the app and enjoy it.
+
+## Installation instructions
+
+The app will be uploaded to Google Play and Apple Store when it is ready for use.
+Search  **celiac - Isreal** and press the Install button
+
+## How to use our app
+
+When a celiac patient searches for a restaurant / grocery store / hotel that sells gluten-free food, all he has to do is type in the search line the geographic location he is looking for. The application will provide him with the information on a list. He can choose to see the information he requested Also on a map
+
+

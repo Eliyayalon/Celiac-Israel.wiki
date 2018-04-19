@@ -31,7 +31,7 @@ https://github.com/Eliyayalon/Celiac-Israel/projects/2
 
 
 # Documentation of Relevant links ----- change all this
-User Manual
+[User Manual](https://github.com/Eliyayalon/Celiac-Israel/wiki/User-Manual)
 
 Development Manual
 

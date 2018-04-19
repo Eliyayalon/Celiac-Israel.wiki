@@ -35,7 +35,7 @@ User Manual
 
 Development Manual
 
-SRS
+[SRS](https://github.com/Eliyayalon/Celiac-Israel/wiki/SRS)
 
 [SDS](https://github.com/Eliyayalon/Celiac-Israel/wiki/SDS)
 

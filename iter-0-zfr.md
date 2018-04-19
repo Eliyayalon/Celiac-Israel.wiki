@@ -30,10 +30,8 @@ https://github.com/Eliyayalon/Celiac-Israel/projects/2
 ![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/prototype.jpg?raw=true)
 
 
-# Documentation of Relevant links ----- change all this
+# Documentation of Relevant links 
 [User Manual](https://github.com/Eliyayalon/Celiac-Israel/wiki/User-Manual)
-
-Development Manual
 
 [SRS](https://github.com/Eliyayalon/Celiac-Israel/wiki/SRS)
 

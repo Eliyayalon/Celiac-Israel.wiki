@@ -1,10 +1,11 @@
 # Iteration 0 - Zero Feature Release
 ## Content
 * [Iteration Goals](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-zfr#iteration-goal)
-* [Team Roles](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-zfr#iteration-goal)
+* [Team Roles](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-ZFR/_edit#team-roles)
 * [Task Management](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-zfr#task-management)
-* [Documentation](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-zfr#documentation)
-* [ Meeting Summaries](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-zfr#meeting-summaries--------change-all-this)
+* [User Stories](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-ZFR/_edit#user-stories)
+* [Documentation](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-ZFR/_edit#documentation)
+* [Meeting Summaries](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-zfr#meeting-summaries--------change-all-this)
 
 * [Retrospective](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-zfr/_edit)
 [Process, Methods & Tools](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-zfr#process-methods--tools)
@@ -22,13 +23,8 @@ The ZFR contains:
 3. documentation.<br/>
 4. The first round will be esigned in the Scrum method.<br/>
 ZFR document describes which missions we already did and which missions we need to do.
-##Team Roles
-## The document include:----- change all this
-List the User Stories sorted by customer needs and divided by rounds
-Display our Prototype - the login screens view
-Getting started with version management
-Preliminary documentation
-Planning the first round using the Scram method
+
+## Team Roles
 
 ## Task Management
 https://github.com/Eliyayalon/Celiac-Israel/projects/2
@@ -49,6 +45,7 @@ The project includes two different systems:<br/> Web application for the user an
 5. Button of logout
 6. "Changes made successfully" popup window when finish making a database change
 
+
 # Documentation
 ## prototype:
 
@@ -63,7 +60,8 @@ The project includes two different systems:<br/> Web application for the user an
 [SRS](https://github.com/Eliyayalon/Celiac-Israel/wiki/SRS)
 
 [SDS](https://github.com/Eliyayalon/Celiac-Israel/wiki/SDS)
-##Retrospective
+
+## Retrospective
 
 
 

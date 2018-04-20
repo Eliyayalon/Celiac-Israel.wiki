@@ -2,21 +2,21 @@
 ## Content
   🔹 [Iteration Goals](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-zfr#iteration-goal)
 
-  🔹 [Team Roles](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-ZFR/_edit#team-roles)
+  🔹 [Team Roles](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-ZFR#team-roles)
 
-  🔹 [Task Management](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-zfr#task-management)
+  🔹 [Task Management](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-ZFR#task-management)
 
-  🔹 [User Stories](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-ZFR/_edit#user-stories)
+  🔹 [User Stories](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-ZFR#user-stories)
 
-  🔹 [Documentation](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-ZFR/_edit#documentation)
+  🔹 [Documentation](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-ZFR#documentation)
 
-  🔹 [Meeting Summaries](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-zfr#meeting-summaries--------change-all-this)
+  🔹 [Meeting Summaries](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-ZFR#meeting-summaries)
 
-  🔹 [Retrospective](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-zfr/_edit)
+  🔹 [Retrospective]https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-ZFR#retrospective)
 
-  🔹[Process, Methods & Tools](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-zfr#process-methods--tools)
+  🔹[Process, Methods & Tools](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-ZFR#process-methods--tools)
 
-  🔹 [Next Iteration Planning](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-zfr#next-iteration-1-mvp)
+  🔹 [Next Iteration Planning](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-ZFR#next-iteration-planning)
 
 ## Iteration Goal
 The first iteration focuses on the administrative organization and infrastructure without product supply.<br/> 

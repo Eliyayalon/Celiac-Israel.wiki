@@ -27,13 +27,18 @@ https://github.com/Eliyayalon/Celiac-Israel/projects/2
 ## User Stories
 The project includes two parts: Web application for the user and a web application for the admin
 ### us for the user:
-1- 
-### us for the admin:
-1. The Admin interface includes logging in
-2. the main screen of the admin will display the database
+1. Location typing option
+2. Show nearby restaurants 
+3. Entrance to the restaurant's website when you click on the restaurant logo
+4. Button of back to the home screen
+
+### US for the admin:
+1. logging in at system entrance
+2. display the database in the main screen of the admin 
 3. A Edit or Remove option appears next to each line in the database
 4. Button of adding a line
 5. Button of logout
+6. "Changes made successfully" popup window when finish making a database change
 
 # Documentation
 ## prototype:

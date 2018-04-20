@@ -25,7 +25,7 @@ Planning the first round using the Scram method
 https://github.com/Eliyayalon/Celiac-Israel/projects/2
 
 ## User Stories
-The project includes two parts: Web application for the user and a web application for the admin
+The project includes two different systems:<br/> Web application for the user and a web application for the admin
 ### us for the user:
 1. Location typing option
 2. Show nearby restaurants 

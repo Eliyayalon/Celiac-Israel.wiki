@@ -1,15 +1,22 @@
 # Iteration 0 - Zero Feature Release
 ## Content
-* [Iteration Goals](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-zfr#iteration-goal)
-* [Team Roles](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-ZFR/_edit#team-roles)
-* [Task Management](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-zfr#task-management)
-* [User Stories](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-ZFR/_edit#user-stories)
-* [Documentation](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-ZFR/_edit#documentation)
-* [Meeting Summaries](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-zfr#meeting-summaries--------change-all-this)
+  🔹 [Iteration Goals](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-zfr#iteration-goal)
 
-* [Retrospective](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-zfr/_edit)
-[Process, Methods & Tools](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-zfr#process-methods--tools)
-* [Next Iteration Planning](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-zfr#next-iteration-1-mvp)
+  🔹 [Team Roles](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-ZFR/_edit#team-roles)
+
+  🔹 [Task Management](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-zfr#task-management)
+
+  🔹 [User Stories](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-ZFR/_edit#user-stories)
+
+  🔹 [Documentation](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-ZFR/_edit#documentation)
+
+  🔹 [Meeting Summaries](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-zfr#meeting-summaries--------change-all-this)
+
+  🔹 [Retrospective](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-zfr/_edit)
+
+  🔹[Process, Methods & Tools](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-zfr#process-methods--tools)
+
+  🔹 [Next Iteration Planning](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-zfr#next-iteration-1-mvp)
 
 ## Iteration Goal
 The first iteration focuses on the administrative organization and infrastructure without product supply.<br/> 
@@ -17,17 +24,23 @@ The ZFR contains:
 <br/>
 1. List of User Stories that are sorted by the customer needs and divided by rounds.<br/>
 2. Exploring the necessary development tools: <br/>
-  *  Display Prototype.<br/>
-  *  Start using the version control system.<br/>
-  *  Preliminary.<br/>
+   *  Display Prototype.<br/>
+   *  Start using the version control system.<br/>
+   *  Preliminary.<br/>
 3. documentation.<br/>
 4. The first round will be esigned in the Scrum method.<br/>
 ZFR document describes which missions we already did and which missions we need to do.
 
 ## Team Roles
+Our team is dynamic and issues are assigned on "as needed"-basis in each iteration.<br/>
+The representative regrading professional inquires in front of our organization is Hallel Davdian.
 
 ## Task Management
-https://github.com/Eliyayalon/Celiac-Israel/projects/2
+### Issues and boards
+  * links to [issues](https://github.com/Eliyayalon/Celiac-Israel/issues). <br/>
+  * links to [kanban board](https://github.com/Eliyayalon/Celiac-Israel/projects/2).
+### Total Estimation
+estimation for each iteration by milestones [ click here](https://github.com/Eliyayalon/Celiac-Israel/milestones)
 
 ## User Stories
 The project includes two different systems:<br/> Web application for the user and a web application for the admin
@@ -45,34 +58,29 @@ The project includes two different systems:<br/> Web application for the user an
 5. Button of logout
 6. "Changes made successfully" popup window when finish making a database change
 
+## Documentation 
+### Relevant links 
+* [SRS](https://github.com/Eliyayalon/Celiac-Israel/wiki/SRS).<br/>
+* [SDS](https://github.com/Eliyayalon/Celiac-Israel/wiki/SDS).<br/>
+* [User Manual](https://github.com/Eliyayalon/Celiac-Israel/wiki/User-Manual).
+* Developers Manual// ראיתי אצל אסתי? 
 
-# Documentation
 ## prototype:
-
-# User Interface Prototype
-### Application interface
+### User Application interface
 ![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/prototype.jpg?raw=true)
-
-
-## Documentation of Relevant links 
-[User Manual](https://github.com/Eliyayalon/Celiac-Israel/wiki/User-Manual)
-
-[SRS](https://github.com/Eliyayalon/Celiac-Israel/wiki/SRS)
-
-[SDS](https://github.com/Eliyayalon/Celiac-Israel/wiki/SDS)
+ for the fully first version of prototype, displayed in the first client-team session meeting [click here](https://github.com/Eliyayalon/Celiac-Israel/wiki/SRS#user-interface-prototype) 
 
 ## Retrospective
+Retrospective information will be relevant from the first iteration forward./*חנן  כתב לשנות !!
 
-
-
-## Meeting Summaries  ----- change all this
-In this session we distribute roles of team members, and open a progress table to track project tasks. After consulting with our course instructor, it was decided to meet with the client in order to continue the work on the project. During our last meeting with the client, we showed our SRS document and system prototype based on the first meeting we had. We discussed the requirements and decided together to focus on the mobile application and also on the PC web application. We focus and manufacture the application by knowing the encounter with the client. Mobile applications for volunteer staff and volunteer team manager.
-
+## Meeting Summaries  
+לתרגם את מה שאליה כתבה בפגישה...
+.
 ## Process, Methods & Tools
 * Visual Studio Code
 * Firebase Database
 * angular
 
-## Next iteration 1 MVP
-Iteration 1 MVP
+## Next Iteration Planning
+[Iteration 1- MVP](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-1--MVP)//  תכנון איטרציה 1 ריק בנתיים
 

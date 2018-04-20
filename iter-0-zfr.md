@@ -26,7 +26,7 @@ https://github.com/Eliyayalon/Celiac-Israel/projects/2
 
 ## User Stories
 The project includes two different systems:<br/> Web application for the user and a web application for the admin
-### us for the user:
+### US for the user:
 1. Location typing option
 2. Show nearby restaurants 
 3. Entrance to the restaurant's website when you click on the restaurant logo

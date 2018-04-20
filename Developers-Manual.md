@@ -1,5 +1,5 @@
 ## How to get the code?
-for getting relevant permission  to our project and access to our code, please contact with the main admin,[Hallel Davdian](https://github.com/hallel1),  with a little explanation for what are you plans to do with it. 
+for getting relevant permission  to our project and access to our code, please contact with the main admin with a little explanation for what are you plans to do with it. 
 
 ## How to  compile and run the project
 1. confirm that you had install angular in your computer if not, [install](https://angular.io/) it

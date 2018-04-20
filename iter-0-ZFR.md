@@ -1,6 +1,15 @@
-# Iteration 0 ZFR
+# Iteration 0 - Zero Feature Release
+## Content
+* [Iteration Goals](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-zfr#iteration-goal)
+* [Team Roles](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-zfr#iteration-goal)
+* [Task Management](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-zfr#task-management)
+* [Documentation](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-zfr#documentation)
+* [ Meeting Summaries](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-zfr#meeting-summaries--------change-all-this)
 
-## Iteration 0 - Zero Feature Release
+* [Retrospective](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-zfr/_edit)
+[Process, Methods & Tools](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-zfr#process-methods--tools)
+* [Next Iteration Planning](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-zfr#next-iteration-1-mvp)
+
 ## Iteration Goal
 The first iteration focuses on the administrative organization and infrastructure without product supply.<br/> 
 The ZFR contains:
@@ -13,7 +22,7 @@ The ZFR contains:
 3. documentation.<br/>
 4. The first round will be esigned in the Scrum method.<br/>
 ZFR document describes which missions we already did and which missions we need to do.
-
+##Team Roles
 ## The document include:----- change all this
 List the User Stories sorted by customer needs and divided by rounds
 Display our Prototype - the login screens view
@@ -48,12 +57,13 @@ The project includes two different systems:<br/> Web application for the user an
 ![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/prototype.jpg?raw=true)
 
 
-# Documentation of Relevant links 
+## Documentation of Relevant links 
 [User Manual](https://github.com/Eliyayalon/Celiac-Israel/wiki/User-Manual)
 
 [SRS](https://github.com/Eliyayalon/Celiac-Israel/wiki/SRS)
 
 [SDS](https://github.com/Eliyayalon/Celiac-Israel/wiki/SDS)
+##Retrospective
 
 
 

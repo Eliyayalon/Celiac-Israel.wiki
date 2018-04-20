@@ -12,7 +12,7 @@
 
   🔹 [Meeting Summaries](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-ZFR#meeting-summaries)
 
-  🔹 [Retrospective]https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-ZFR#retrospective)
+  🔹 [Retrospective](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-ZFR#retrospective)
 
   🔹[Process, Methods & Tools](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-ZFR#process-methods--tools)
 

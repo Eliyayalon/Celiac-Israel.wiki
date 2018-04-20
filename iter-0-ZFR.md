@@ -63,19 +63,18 @@ The project includes two different systems:<br/> Web application for the user an
 * [SRS](https://github.com/Eliyayalon/Celiac-Israel/wiki/SRS).<br/>
 * [SDS](https://github.com/Eliyayalon/Celiac-Israel/wiki/SDS).<br/>
 * [User Manual](https://github.com/Eliyayalon/Celiac-Israel/wiki/User-Manual).
-* Developers Manual// ראיתי אצל אסתי? 
+* [Developers Manual](https://github.com/Eliyayalon/Celiac-Israel/wiki/Developers-Manual). 
 
 ## prototype:
 ### User Application interface
 ![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/prototype.jpg?raw=true)
- for the fully first version of prototype, displayed in the first client-team session meeting [click here](https://github.com/Eliyayalon/Celiac-Israel/wiki/SRS#user-interface-prototype) 
+ for the fully first version of prototype, displayed in the first client-team session meeting [click here](https://github.com/Eliyayalon/Celiac-Israel/wiki/SRS#user-interface-prototype) **// לעלות למאגר את הקובץ המלא עם הפונקציונליות???**
 
-## Retrospective
-Retrospective information will be relevant from the first iteration forward./*חנן  כתב לשנות !!
 
 ## Meeting Summaries  
 לתרגם את מה שאליה כתבה בפגישה...
-.
+## Retrospective// לא מבינה מזהה
+
 ## Process, Methods & Tools
 * Visual Studio Code
 * Firebase Database

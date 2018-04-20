@@ -20,8 +20,21 @@ Display our Prototype - the login screens view
 Getting started with version management
 Preliminary documentation
 Planning the first round using the Scram method
+
 ## Task Management
 https://github.com/Eliyayalon/Celiac-Israel/projects/2
+
+## User Stories
+The project includes two parts: Web application for the user and a web application for the admin
+### us for the user:
+1- 
+### us for the admin:
+1- The Admin interface includes logging in
+2- the main screen of the admin will display the database
+3- A Edit or Remove option appears next to each line in the database
+4- Button of adding a line
+5- Button of logout
+
 # Documentation
 ## prototype:
 
@@ -37,12 +50,6 @@ https://github.com/Eliyayalon/Celiac-Israel/projects/2
 
 [SDS](https://github.com/Eliyayalon/Celiac-Israel/wiki/SDS)
 
-## User Stories
-The project includes two parts: Web application for the user and a web application for the admin
-### us for the user:
-1- 
-### us for the admin:
-1- 
 
 
 ## Meeting Summaries  ----- change all this

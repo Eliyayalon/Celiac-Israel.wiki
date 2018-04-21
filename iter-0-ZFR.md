@@ -76,6 +76,7 @@ We asked representatives of the association prioritize their requests and select
 1. That the database we choose will contain lots of fields and details about the place and will be flexible to change.
 2. Management interface rested, To anonymous client will be available suggest a new restaurant to be added to the app, and to add a restaurant there will be required fields and optional fields.
 <br/>
+
 ## Retrospective// לא מבינה מזהה
 
 ## Process, Methods & Tools

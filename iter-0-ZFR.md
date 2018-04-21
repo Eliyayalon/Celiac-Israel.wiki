@@ -90,7 +90,8 @@ We asked representatives of the association prioritize their requests and select
 **Requests in a very low priority order (Only if there is time left):** <br/>
 1. search by name of restaurant.  
 2. That it will be possible to rank the restaurant by connecting anonymous customers, where each customer can only rate once
-## Retrospective// לא מבינה מזהה
+## Retrospective
+After the first iteration, We will hold a meeting by the project team to discuss the success of iteration and the possible improvements towards the next round.
 
 ## Process, Methods & Tools
 * Visual Studio Code

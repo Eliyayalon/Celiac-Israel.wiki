@@ -81,5 +81,5 @@ The project includes two different systems:<br/> Web application for the user an
 * angular
 
 ## Next Iteration Planning
-[Iteration 1- MVP](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-1--MVP)//  תכנון איטרציה 1 ריק בנתיים
+[Iteration 1- MVP](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-1--MVP)
 

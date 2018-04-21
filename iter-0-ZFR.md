@@ -86,6 +86,7 @@ We asked representatives of the association prioritize their requests and select
 6. Requested that when the user enters an address - Google will complete the search.
 7. That the interface would be similar to an existing one in Italy. 
 <br/>
+**Additional points raised:**
 **Requests in a very low priority order (Only if there is time left)**
 
 1. search by name of restaurant.  

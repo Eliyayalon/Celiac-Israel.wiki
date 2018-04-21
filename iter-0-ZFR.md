@@ -80,6 +80,7 @@ We asked representatives of the association prioritize their requests and select
 **Additional points raised:**
 1. Build the database with fictitious restaurants (the real restaurants the association will bring in).
 2. When downloading the app, a regulations will appear that the user will need to approve in order to continue downloading the app (they'll give us the document later).
+3. There will be a map of Israel on which the existing restaurants are marked and on which will be possible to zoom in and zoom out.
 
 ## Retrospective// לא מבינה מזהה
 

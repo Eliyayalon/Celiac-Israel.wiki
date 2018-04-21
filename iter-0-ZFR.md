@@ -87,8 +87,7 @@ We asked representatives of the association prioritize their requests and select
 7. That the interface would be similar to an existing one in Italy. 
 <br/>
 **Requests in a very low priority order (Only if there is time left)**
-
-1. search by name of restaurant. 
+1. search by name of restaurant.  
 2. That it will be possible to rank the restaurant by connecting anonymous customers, where each customer can only rate once
 ## Retrospective// לא מבינה מזהה
 

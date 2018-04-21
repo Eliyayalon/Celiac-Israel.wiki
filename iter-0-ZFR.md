@@ -83,7 +83,12 @@ We asked representatives of the association prioritize their requests and select
 3. There will be a map of Israel on which the existing restaurants are marked and on which will be possible to zoom in and zoom out.
 4. After the user enters his location and the app shows him the restaurants nearby - Filter options appear in order to make it easier to find what he wants.
 5. At the moment we will really start in restaurants but they asked to be able to add later hotels, cafes, etc.
-
+6. Requested that when the user enters an address - Google will complete the search.
+7. That the interface would be similar to an existing one in Italy. 
+<br/>
+**Requests in a very low priority order - Only if there is time left**
+1. search by name of restaurant. 
+2. That it will be possible to rank the restaurant by connecting anonymous customers, where each customer can only rate once
 ## Retrospective// לא מבינה מזהה
 
 ## Process, Methods & Tools

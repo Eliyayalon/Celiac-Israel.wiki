@@ -81,6 +81,8 @@ We asked representatives of the association prioritize their requests and select
 1. Build the database with fictitious restaurants (the real restaurants the association will bring in).
 2. When downloading the app, a regulations will appear that the user will need to approve in order to continue downloading the app (they'll give us the document later).
 3. There will be a map of Israel on which the existing restaurants are marked and on which will be possible to zoom in and zoom out.
+4. After the user enters his location and the app shows him the restaurants nearby - Filter options appear in order to make it easier to find what he wants.
+5. At the moment we will really start in restaurants but they asked to be able to add later hotels, cafes, etc.
 
 ## Retrospective// לא מבינה מזהה
 

@@ -77,6 +77,10 @@ We asked representatives of the association prioritize their requests and select
 2. Management interface rested, To anonymous client will be available suggest a new restaurant to be added to the app, and to add a restaurant there will be required fields and optional fields.
 <br/>
 
+**Additional points raised:**
+1. Build the database with fictitious restaurants (the real restaurants the association will bring in).
+2. When downloading the app, a regulations will appear that the user will need to approve in order to continue downloading the app (they'll give us the document later).
+
 ## Retrospective// לא מבינה מזהה
 
 ## Process, Methods & Tools

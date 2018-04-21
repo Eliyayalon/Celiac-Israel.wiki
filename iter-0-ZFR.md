@@ -68,7 +68,7 @@ The project includes two different systems:<br/> Web application for the user an
 ## prototype:
 ### User Application interface
 ![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/prototype.jpg?raw=true)
- for the fully first version of prototype, displayed in the first client-team session meeting [click here](https://github.com/Eliyayalon/Celiac-Israel/wiki/SRS#user-interface-prototype) **// לעלות למאגר את הקובץ המלא עם הפונקציונליות???**
+ for the fully first version of prototype, displayed in the first client-team session meeting [click here](https://github.com/Eliyayalon/Celiac-Israel/wiki/SRS#user-interface-prototype) **
 
 
 ## Meeting Summaries  

@@ -12,4 +12,7 @@ Search  **celiac - Isreal** and press the Install button
 
 When a celiac patient searches for a restaurant / grocery store / hotel that sells gluten-free food, all he has to do is type in the search line the geographic location he is looking for. The application will provide him with the information on a list. He can choose to see the information he requested Also on a map
 
+## Technical Support and Bugs
+For any problem and technical support you can contact via github  by living  massage in the github-account of one of our member of this projects.
+
 

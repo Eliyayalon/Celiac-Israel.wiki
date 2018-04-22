@@ -70,7 +70,7 @@ The project includes two different systems:<br/> Web application for the user an
 ![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/prototype.jpg?raw=true)
  for the fully first version of prototype, displayed in the first client-team session meeting [click here](https://github.com/Eliyayalon/Celiac-Israel/wiki/SRS#user-interface-prototype) 
 To view a simulation for a prototype download [justinmind](https://www.justinmind.com/download). <br/>
-link to the prototype: 
+link to our prototype: [click here](https://github.com/Eliyayalon/Celiac-Israel/blob/master/Prototype1.vp) 
 
 
 ## Meeting Summaries  

@@ -53,3 +53,6 @@ ZFR document describes which missions we already did and which missions we need 
 3. Learn to work with firebase - create fictitious tables to practice working with DB
 4. Basic design for both user and admin apps
 
+## Next Iteration Planning
+
+

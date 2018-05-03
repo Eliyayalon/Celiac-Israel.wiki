@@ -1,3 +1,52 @@
+
+
+
+
+
+# Iteration 1 - Minimal viable product
+## Content
+  🔹 [Iteration Goals](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-zfr#iteration-goal)
+
+  🔹 [Team Roles](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-ZFR#team-roles)
+
+  🔹 [Task Management](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-ZFR#task-management)
+
+  🔹 [User Stories](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-ZFR#user-stories)
+
+  🔹 [Documentation](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-ZFR#documentation)
+
+  🔹 [Meeting Summaries](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-ZFR#meeting-summaries)
+
+  🔹 [Retrospective](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-ZFR#retrospective)
+
+  🔹[Process, Methods & Tools](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-ZFR#process-methods--tools)
+
+  🔹 [Next Iteration Planning](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-ZFR#next-iteration-planning)
+
+## Iteration Goal
+The first iteration focuses on the administrative organization and infrastructure without product supply.<br/> 
+The ZFR contains:
+<br/>
+1. List of User Stories that are sorted by the customer needs and divided by rounds.<br/>
+2. Exploring the necessary development tools: <br/>
+   *  Display Prototype.<br/>
+   *  Start using the version control system.<br/>
+  
+3. documentation.<br/>
+4. The first round will be esigned in the Scrum method.<br/>
+ZFR document describes which missions we already did and which missions we need to do.
+
+
+
+
+
+
+
+
+
+
+
+
 # Our plan for iter 1:
 1. Firebase authentication for the admin wab app - understand how we create a new user and password and add it to the DB or alternatively, generate authentication with Google / Facebook / Twitter account, etc.
 2. Builiding the core code for the user and admin apps(basic functionality) -We will start writing the project code in Angular. In this iteration, our focus will not be on the functionality of the code, but rather on writing a good structured skeleton.

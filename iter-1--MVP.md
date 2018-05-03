@@ -34,8 +34,8 @@ Our team is dynamic and issues are assigned on "as needed"-basis in each iterati
 The representative regrading professional inquires in front of our organization is Hallel Davdian.
 
 **Hallel Davidian & Yehudit Perel** - Create a screen of adding a restaurant in the admin interface, conect the data that the admin insert on the app into the database.<br/>
-**Libi kroizer & Eliya Ayalon** - Create the screen login of the admin and create authentication by connecting to firebase<br/>
-**Adiel Reuven**-<br/>
+**Libi kroizer & Eliya Ayalon** - Create the screen login of the admin and create authentication by connecting to firebase.<br/>
+**Adiel Reuven** - Create all user interface screens and switch between screens.<br/>
 
 
 

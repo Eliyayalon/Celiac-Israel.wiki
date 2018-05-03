@@ -33,9 +33,9 @@
 Our team is dynamic and issues are assigned on "as needed"-basis in each iteration.<br/>
 The representative regrading professional inquires in front of our organization is Hallel Davdian.
 
-Hallel Davidian & Yehudit Perel-</br>
-Libi kroizer & Eliya Ayalon-</br>
-Adiel Reuven-</br>
+Hallel Davidian & Yehudit Perel-<br/>
+Libi kroizer & Eliya Ayalon-<br/>
+Adiel Reuven-<br/>
 
 
 

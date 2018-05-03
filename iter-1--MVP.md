@@ -29,6 +29,10 @@
 3. Learn to work with firebase - create fictitious tables to practice working with DB
 4. Basic design for both user and admin apps
 
+## Team Roles
+Our team is dynamic and issues are assigned on "as needed"-basis in each iteration.<br/>
+The representative regrading professional inquires in front of our organization is Hallel Davdian.
+
 
 
 

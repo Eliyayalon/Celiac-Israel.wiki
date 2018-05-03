@@ -33,9 +33,9 @@
 Our team is dynamic and issues are assigned on "as needed"-basis in each iteration.<br/>
 The representative regrading professional inquires in front of our organization is Hallel Davdian.
 
-Hallel Davidian & Yehudit Perel-Create a screen of adding a restaurant in the admin interface, conect the data that the admin insert on the app into the database.<br/>
-Libi kroizer & Eliya Ayalon-<br/>
-Adiel Reuven-<br/>
+**Hallel Davidian & Yehudit Perel** - Create a screen of adding a restaurant in the admin interface, conect the data that the admin insert on the app into the database.<br/>
+**Libi kroizer & Eliya Ayalon** -<br/>
+**Adiel Reuven**-<br/>
 
 
 

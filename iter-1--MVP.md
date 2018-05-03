@@ -54,5 +54,6 @@ ZFR document describes which missions we already did and which missions we need 
 4. Basic design for both user and admin apps
 
 ## Next Iteration Planning
+[iteration 2](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-2)
 
 

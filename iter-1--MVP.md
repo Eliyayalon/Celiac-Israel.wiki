@@ -1,15 +1,11 @@
 
-
-
-
-
 # Iteration 1 - Minimal viable product
 ## Content
   🔹 [Iteration Goals](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-1--MVP#iteration-goal)
 
-  🔹 [Team Roles](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-ZFR#team-roles)
+  🔹 [Team Roles]()
 
-  🔹 [Task Management](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-ZFR#task-management)
+  🔹 [Task Management](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-1--MVP#team-roles)
 
   🔹 [User Stories](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-ZFR#user-stories)
 
@@ -37,22 +33,60 @@ The representative regrading professional inquires in front of our organization 
 **Libi kroizer & Eliya Ayalon** - Create the screen login of the admin and create authentication by connecting to firebase.<br/>
 **Adiel Reuven** - Create all user interface screens and switch between screens.<br/>
 
-## Task Management הלל תעדכני את הקנבן והמיילסטון כדי שנוכל לעשות להם צילומי מסך   
+## Task Management //הלל תעדכני את הקנבן והמיילסטון כדי שנוכל לעשות להם צילומי מסך   
 ### Issues and boards
   * links to [issues](https://github.com/Eliyayalon/Celiac-Israel/issues). <br/>
   * links to [kanban board](https://github.com/Eliyayalon/Celiac-Israel/projects/2).
+
 ### Total Estimation
+two weeks 
 estimation for each iteration by milestones [ click here](https://github.com/Eliyayalon/Celiac-Israel/milestones)
+
 ### screen shots // להוסיף תמונות אחרי שנעדכן את הקנבן
 
+## Documentation 
+### Relevant links 
+* [SRS](https://github.com/Eliyayalon/Celiac-Israel/wiki/SRS).<br/>
+* [SDS](https://github.com/Eliyayalon/Celiac-Israel/wiki/SDS).<br/>
+* [User Manual](https://github.com/Eliyayalon/Celiac-Israel/wiki/User-Manual).
+* [Developers Manual](https://github.com/Eliyayalon/Celiac-Israel/wiki/Developers-Manual). 
+* [iter0-ZFR](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-ZFR)
+
+## Product review summary
+
+**Admin app -**
+*  create the  main page  that apply the admmin to login  or sign up to the application by given is email address and password  
+*  create the structure of the database according to the required criteria 
+were in each page we  enabled  entered data to  be saved in the fire-base.
+
+**User app-**
+* create all  the need page for the app and and and  find how   supported the functionality of switching pages
+
+In generally, we succeeded to do all the tasks that was  defined ,for this iteration.
+ test the functionality and verify that it work as wanted.
 
 
+## Meeting Summary
+In this iteration we unfortunately could not meet up with the association
+but we continued to manage a continuous phone contact for each question  or important update we had.
 
+### important point that came up at the conversation  
+*  agreed  to change  from working with azur serveries, as the wanted in the beginning ,  to fire-base frame work. 
+* agreed to pay  for using API service if need to. 
+* fully understandable of the required criteria of database
+ 
+## Retrospective
+### Process 
+fortunately the project progress for this iteration goes as we planned, each task was fulfilled and for each problem, found solution
 
+### Methods & Tools
+ we are working in angular platform  using Visual Studio Code and save our code documentation using git-hub.  
+each of us written his code on his own local computer' while we performed the actual merging by using github code  versioning system.
 
-
-
-
+### Code review
+During  this iteration  we encountered in many code  problems Such as   app design pages , switching pages, connection to the fire-base .
+we faced with each problem that come up by communication with each other, using helping forms and by And consulting with our Course guides
+ 
 ## Next Iteration Planning
 [iteration 2](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-2)
 

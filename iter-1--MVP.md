@@ -3,21 +3,19 @@
 ## Content
   🔹 [Iteration Goals](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-1--MVP#iteration-goal)
 
-  🔹 [Team Roles]()
+  🔹 [Team Roles](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-1--MVP#team-roles)
 
-  🔹 [Task Management](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-1--MVP#team-roles)
+  🔹 [Task Management](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-1--MVP#task-management-%D7%94%D7%9C%D7%9C-%D7%AA%D7%A2%D7%93%D7%9B%D7%A0%D7%99-%D7%90%D7%AA-%D7%94%D7%A7%D7%A0%D7%91%D7%9F-%D7%95%D7%94%D7%9E%D7%99%D7%99%D7%9C%D7%A1%D7%98%D7%95%D7%9F-%D7%9B%D7%93%D7%99-%D7%A9%D7%A0%D7%95%D7%9B%D7%9C-%D7%9C%D7%A2%D7%A9%D7%95%D7%AA-%D7%9C%D7%94%D7%9D-%D7%A6%D7%99%D7%9C%D7%95%D7%9E%D7%99-%D7%9E%D7%A1%D7%9A)
 
-  🔹 [User Stories](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-ZFR#user-stories)
+  🔹 [Documentation](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-1--MVP#documentation)
 
-  🔹 [Documentation](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-ZFR#documentation)
+  🔹[Product review summary](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-1--MVP#product-review-summary)
 
-  🔹 [Meeting Summaries](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-ZFR#meeting-summaries)
+  🔹 [Meeting Summaries](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-1--MVP#meeting-summary)
 
-  🔹 [Retrospective](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-ZFR#retrospective)
+  🔹 [Retrospective](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-1--MVP#retrospective)
 
-  🔹[Process, Methods & Tools](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-ZFR#process-methods--tools)
-
-  🔹 [Next Iteration Planning](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-ZFR#next-iteration-planning)
+  🔹 [Next Iteration Planning](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-1--MVP#next-iteration-planning)
 
 ## Iteration Goal
 1. Firebase authentication for the admin wab app - understand how we create a new user and password and add it to the DB or alternatively, generate authentication with Google / Facebook / Twitter account, etc.

@@ -31,16 +31,22 @@ The representative regrading professional inquires in front of our organization 
 **Libi kroizer & Eliya Ayalon** - Create the screen login of the admin and create authentication by connecting to firebase.<br/>
 **Adiel Reuven** - Create all user interface screens and switch between screens.<br/>
 
-## Task Management //הלל תעדכני את הקנבן והמיילסטון כדי שנוכל לעשות להם צילומי מסך   
+## Task Management 
 ### Issues and boards
   * links to [issues](https://github.com/Eliyayalon/Celiac-Israel/issues). <br/>
   * links to [kanban board](https://github.com/Eliyayalon/Celiac-Israel/projects/2).
+
+### Tasks that have been closed
+[zfr](https://github.com/Eliyayalon/Celiac-Israel/issues/4)
+[make screen for add or edit restaurant](https://github.com/Eliyayalon/Celiac-Israel/issues/9)
+[Admin authentication ](https://github.com/Eliyayalon/Celiac-Israel/issues/7)
 
 ### Total Estimation
 two weeks 
 estimation for each iteration by milestones [ click here](https://github.com/Eliyayalon/Celiac-Israel/milestones)
 
-### screen shots // להוסיף תמונות אחרי שנעדכן את הקנבן
+### screen shots - End of round image:
+![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/tasksBoard.png)
 
 ## Documentation 
 ### Relevant links 

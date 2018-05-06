@@ -12,3 +12,4 @@
 [Admin authentication ](https://github.com/Eliyayalon/Celiac-Israel/issues/7)
 
 ### End of round image:
+![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/tasksBoard.png)

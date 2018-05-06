@@ -5,3 +5,10 @@
 # Information about the status of the tasks:
 
 [Board tasks](https://github.com/Eliyayalon/Celiac-Israel/projects/2)
+
+### Tasks that have been closed
+[zfr](https://github.com/Eliyayalon/Celiac-Israel/issues/4)
+[make screen for add or edit restaurant](https://github.com/Eliyayalon/Celiac-Israel/issues/9)
+[Admin authentication ](https://github.com/Eliyayalon/Celiac-Israel/issues/7)
+
+### End of round image:

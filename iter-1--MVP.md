@@ -15,6 +15,8 @@
 
   🔹 [Retrospective](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-1--MVP#retrospective)
 
+  🔹[Testing](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-1--MVP#testing)
+
   🔹 [Next Iteration Planning](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-1--MVP#next-iteration-planning)
 
 ## Iteration Goal
@@ -91,6 +93,21 @@ each of us written his code on his own local computer' while we performed the ac
 During  this iteration  we encountered in many code  problems Such as   app design pages , switching pages, connection to the fire-base .
 we faced with each problem that come up by communication with each other, using helping forms and by And consulting with our Course guides
  
+## Testing
+
+We'll check the round 1 code
+A. with inputs that supposed to work:
+* On the Add Restaurant button in the admin 
+We will enter data into each field of data and check whether by clicking the save button the data entered in to FireBase (works)
+* On the Login button in the admin - we will check whether inserting an email and password and clicking on the login button will insert the email and password into the database (works)
+* We will check on the user app whether the buttons that supposed to switch between windows are moving to the windows we expected to move to (works)
+B. We will check the following "unlikely to happen" cases as well:
+* Incorrect password and email and click on Login - should not enter
+(Does not work - gets in spite of the incorrect password)
+* In the Phone Insert field, the number 0 is working
+In the beginning of the number? (Does not work)
+
+
 ## Next Iteration Planning
 [iteration 2](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-2)
 

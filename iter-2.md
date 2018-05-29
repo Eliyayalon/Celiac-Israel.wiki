@@ -71,5 +71,8 @@ We'll check the round 2 code.
   user's app and on the admin site. (Currently it works in the user but not in the admin)
 
 * In this round, we also made bindings between pages. To test this, we checked that every button clicked went to the required page.
+* enter a location that does not exist in the database, expect to receive an error message(work).
+.
 
-* 
+### B. Extreme case
+* Insert empty input into user's location field, expect to receive an error message(work). 

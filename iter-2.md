@@ -9,6 +9,8 @@
 
 🔹 [Product review summary](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-2#product-review-summary)
 
+🔹 [Testing]()
+
 
 
 ## Iteration Goal:
@@ -63,7 +65,7 @@ estimation for each iteration by milestones [ click here](https://github.com/Eli
 In generally, our purpose was learning how to enter and pull data from the database,
 in emphasis on pulling information and learning how it is presented in the application.
 
-Testing
+## Testing
 We'll check the round 1 code A. with inputs that supposed to work:
 
 On the Add Restaurant button in the admin We will enter data into each field of data and check whether by clicking the save button the data entered in to FireBase (works)

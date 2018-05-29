@@ -1,7 +1,7 @@
 ## Content
 🔹 [Iteration Goals](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-2#iteration-goal)
 
-🔹 [Team Roles](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-2#Team-Roles)
+🔹 [Team Roles](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-2#team-roles)
 
 🔹 [Task Management](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-2#task-for-this-round)
 

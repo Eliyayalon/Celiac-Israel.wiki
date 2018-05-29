@@ -19,18 +19,18 @@
 
 ### Task for this round:
 * Learning Ionic due to change of the framework of the user application.
-* [Switch between screens using a button](https://github.com/Eliyayalon/Celiac-Israel/issues/27)
-* [Extracting information to admin](https://github.com/Eliyayalon/Celiac-Israel/issues/15)
-* [Extracting information to user](https://github.com/Eliyayalon/Celiac-Israel/issues/13)
+* [move by button](https://github.com/Eliyayalon/Celiac-Israel/projects/2#card-9531527)
+* [move by button 2](https://github.com/Eliyayalon/Celiac-Israel/projects/2#card-9531497)
+* [Extracting information to admin](https://github.com/Eliyayalon/Celiac-Israel/projects/2#card-9531505)
+* [Extracting information to user](https://github.com/Eliyayalon/Celiac-Israel/projects/2#card-9531481)
 * [filter resturant by location](https://github.com/Eliyayalon/Celiac-Israel/issues/17)
 
 ## Team Roles:
 Our team is dynamic and issues are assigned on "as needed"-basis in each iteration.<br/>
 The representative regrading professional inquires in front of our organization is Hallel Davdian.
 
-**Libi kroizer & Eliya Ayalon** - Learning how to get data from database by using angular, 
-Learning about the Angular Material.<br/>
-**Adiel Reuven & Hallel Davidian & Yehudit Perel** - Learning how to get data from database by using ionic, and present in user app, filter resturants by location.<br/>
+**Libi kroizer & Eliya Ayalon** - Learning how to get data from database by using angular.<br/>
+**Adiel Reuven & Hallel Davidian & Yehudit Perel** - Learning how to get data from database by using ionic, and present in user app.<br/>
 
 ## Task Management 
 ### Issues and boards
@@ -66,10 +66,11 @@ In generally, our purpose was learning how to enter and pull data from the datab
 in emphasis on pulling information and learning how it is presented in the application.
 
 ## Testing
-We'll check the round 1 code A. with inputs that supposed to work:
+We'll check the round 2 code. 
+### A. with inputs that supposed to work:
+* We will enter data to the database through the administrator's website and check whether they are displayed in the 
+  user's app and on the admin site. (Currently it works in the user but not in the admin)
 
-On the Add Restaurant button in the admin We will enter data into each field of data and check whether by clicking the save button the data entered in to FireBase (works)
-On the Login button in the admin - we will check whether inserting an email and password and clicking on the login button will insert the email and password into the database (works)
-We will check on the user app whether the buttons that supposed to switch between windows are moving to the windows we expected to move to (works) B. We will check the following "unlikely to happen" cases as well:
-Incorrect password and email and click on Login - should not enter (Does not work - gets in spite of the incorrect password)
-In the Phone Insert field, the number 0 is working In the beginning of the number? (Does not work)
+* In this round, we also made bindings between pages. To test this, we checked that every button clicked went to the required page.
+
+* 

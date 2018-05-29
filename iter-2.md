@@ -77,3 +77,6 @@ We'll check the round 2 code.
 
 ### B. Extreme case
 * Insert empty input into user's location field, expect to receive an error message(work). 
+
+### Next Iteration Planning
+[iteration 2](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-3)

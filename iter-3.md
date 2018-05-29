@@ -17,5 +17,6 @@
 * [Display the DB to the admin](https://github.com/Eliyayalon/Celiac-Israel/issues/15)
 
 ## Team Roles:
-Our team is dynamic and issues are assigned on "as needed"-basis in each iteration.<br/>
-The representative regrading professional inquires in front of our organization is Hallel Davdian.
+**Libi kroizer & Eliya Ayalon** - Display the DB to the admin and validation of input .<br/>
+**Adiel Reuven & Hallel Davidian & Yehudit Perel** - Link the restaurants to Google Maps (in the user upp)<br/>
+

@@ -29,7 +29,7 @@ Our team is dynamic and issues are assigned on "as needed"-basis in each iterati
 The representative regrading professional inquires in front of our organization is Hallel Davdian.
 
 **Libi kroizer & Eliya Ayalon** - Learning how to get data from database by using angular, 
-We learned about the Angular Material.<br/>
+Learning about the Angular Material.<br/>
 **Adiel Reuven & Hallel Davidian & Yehudit Perel** - Learning how to get data from database by using ionic, and present in user app, filter resturants by location.<br/>
 
 ## Task Management 

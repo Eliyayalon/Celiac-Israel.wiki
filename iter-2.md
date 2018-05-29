@@ -74,8 +74,9 @@ fortunately the project progress for this iteration goes as we planned, most of 
 each of us written his code on his own local computer' while we performed the actual merging by using github code  versioning system.
 
 ### Code review
-During  this iteration  we encountered in many code  problems Such as   app design pages , switching pages, connection to the fire-base .
-we faced with each problem that come up by communication with each other, using helping forms and by And consulting with our Course guides
+During  this iteration  we encountered in many code  problems Such as: technical problems in the github system-on some computers, the applications could not run(githab 's synchronization problem). 
+ 
+we faced with each problem that come up by communication with each other, using helping forms.
  
 
 ## Testing

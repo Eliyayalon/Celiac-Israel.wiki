@@ -18,5 +18,5 @@
 
 ## Team Roles:
 **Libi kroizer & Eliya Ayalon** - Display the DB to the admin and validation of input .<br/>
-**Adiel Reuven & Hallel Davidian & Yehudit Perel** - Link the restaurants to Google Maps (in the user upp)<br/>
+**Adiel Reuven & Hallel Davidian & Yehudit Perel** - Link the restaurants to Google Maps (in the user upp).<br/>
 

@@ -8,15 +8,13 @@
 
 
 ## Iteration Goal:
-  In the previous round, among the things we did, we built a form that will be used to enter information into the database.<br/>
-  In this round - we would like to present the information from the database to the client and to the admin.
+  In this round - we would like to Link the restaurants to Google Maps (in the user upp), and validation of input on the admin site.
+
 
 ### Task for this round:
-* Learning Ionic due to change of the framework of the user application.
-* [Switch between screens using a button](https://github.com/Eliyayalon/Celiac-Israel/issues/27)
-* [Extracting information to admin](https://github.com/Eliyayalon/Celiac-Israel/issues/15)
-* [Extracting information to user](https://github.com/Eliyayalon/Celiac-Israel/issues/13)
-* [filter resturant by location](https://github.com/Eliyayalon/Celiac-Israel/issues/17)
+* [Add Map](https://github.com/Eliyayalon/Celiac-Israel/issues/20)
+* [validation of input](https://github.com/Eliyayalon/Celiac-Israel/issues/28)
+* [Display the DB to the admin](https://github.com/Eliyayalon/Celiac-Israel/projects/2#card-9531505)
 
 ## Team Roles:
 Our team is dynamic and issues are assigned on "as needed"-basis in each iteration.<br/>

@@ -5,7 +5,7 @@
 
 🔹 [Task Management](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-2#task-management)
 
-🔹 [Documentation](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-1--MVP#documentation)
+🔹 [Documentation](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-2#documentation)
 
 🔹[Product review summary](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-1--MVP#product-review-summary)
 

@@ -65,6 +65,19 @@ estimation for each iteration by milestones [ click here](https://github.com/Eli
 In generally, our purpose was learning how to enter and pull data from the database,
 in emphasis on pulling information and learning how it is presented in the application.
 
+## Retrospective
+### Process 
+fortunately the project progress for this iteration goes as we planned, most of task was Successfully completed but the task of extracting information from the firebase in the admin interface was not finished in this iteration.
+
+### Methods & Tools
+ we are working in angular platform  using Visual Studio Code and save our code documentation using git-hub.  
+each of us written his code on his own local computer' while we performed the actual merging by using github code  versioning system.
+
+### Code review
+During  this iteration  we encountered in many code  problems Such as   app design pages , switching pages, connection to the fire-base .
+we faced with each problem that come up by communication with each other, using helping forms and by And consulting with our Course guides
+ 
+
 ## Testing
 We'll check the round 2 code. 
 ### A. with inputs that supposed to work:

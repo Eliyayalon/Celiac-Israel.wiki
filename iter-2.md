@@ -54,7 +54,7 @@ estimation for each iteration by milestones [ click here](https://github.com/Eli
 ## Product review summary
 
 **Admin app -**
-* Entering data to database.
+* Entering data to database(Continue from previous iteration).
 * Pulling data from the database(still in  process). 
 
 **User app-**

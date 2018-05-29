@@ -21,8 +21,8 @@
 * Learning Ionic due to change of the framework of the user application.
 * [move by button](https://github.com/Eliyayalon/Celiac-Israel/projects/2#card-9531527)
 * [move by button 2](https://github.com/Eliyayalon/Celiac-Israel/projects/2#card-9531497)
-* [Extracting information to admin](https://github.com/Eliyayalon/Celiac-Israel/projects/2#card-9531505)
-* [Extracting information to user](https://github.com/Eliyayalon/Celiac-Israel/projects/2#card-9531481)
+* [Extracting information to admin](https://github.com/Eliyayalon/Celiac-Israel/issues/15)
+* [Extracting information to user](https://github.com/Eliyayalon/Celiac-Israel/issues/13)
 * [filter resturant by location](https://github.com/Eliyayalon/Celiac-Israel/issues/17)
 
 ## Team Roles:

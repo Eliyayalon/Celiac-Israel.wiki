@@ -40,7 +40,7 @@ The representative regrading professional inquires in front of our organization 
 two weeks 
 estimation for each iteration by milestones [ click here](https://github.com/Eliyayalon/Celiac-Israel/milestones)
 
-### screen shots - End of round image:![task board](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/task%20board-%20iter%202.PNG)
+### screen shots - End of round image:![task board](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/%E2%80%8F%E2%80%8Fbord.JPG?raw=true)
 
 ## Documentation 
 ### Relevant links 

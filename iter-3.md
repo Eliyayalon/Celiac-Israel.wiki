@@ -14,7 +14,7 @@
 ### Task for this round:
 * [Add Map](https://github.com/Eliyayalon/Celiac-Israel/issues/20)
 * [validation of input](https://github.com/Eliyayalon/Celiac-Israel/issues/28)
-* [Display the DB to the admin](https://github.com/Eliyayalon/Celiac-Israel/projects/2#card-9531505)
+* [Display the DB to the admin](https://github.com/Eliyayalon/Celiac-Israel/issues/15)
 
 ## Team Roles:
 Our team is dynamic and issues are assigned on "as needed"-basis in each iteration.<br/>

@@ -5,6 +5,8 @@
 
 🔹 [Team Roles](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-3/#team-roles)
 
+🔹 [Meeting Summary](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-3/#meeting-summary)
+
 
 
 ## Iteration Goal:
@@ -21,3 +23,27 @@
 **Libi kroizer & Eliya Ayalon** - Display the DB to the admin and validation of input .<br/>
 **Adiel Reuven & Hallel Davidian & Yehudit Perel** - Link the restaurants to Google Maps (in the user upp).<br/>
 
+## Meeting Summary
+After we met with the members of the association, And showed them the two apps we had prepared
+Their additional requirements were the following:
+
+### -----in the Admin------
+* Add a field to the business type
+* Change food type to restaurant type
+* Display only the fields filled to that place
+* Add a date added or updated - also to the user
+* You can update this date (second priority)
+* Filter by specific fields: Location Date and type of business - only in the admin (third priority)
+* Add Field Activity Area (Ltring)
+* Registration will be within the system !!
+* English support
+
+### -----in the User------
+* Change the error message to a Hebrew message
+* Filter by specific fields: Type of business Type of restaurant
+* Insert text into nav aboat
+* Have an email link in contact
+
+### The two tasks of the Association's first priority
+* Page security - first preference
+* Pop-up at login with terms of use that must press OK 

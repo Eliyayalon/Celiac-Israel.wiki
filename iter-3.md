@@ -14,12 +14,14 @@
 
 
 ### Task for this round:
-* [delete from DB](https://github.com/Eliyayalon/Celiac-Israel/issues/41)
+* [Page security](https://github.com/Eliyayalon/Celiac-Israel/issues/21)
+* [Terms of use for downloading the app](https://github.com/Eliyayalon/Celiac-Israel/issues/32)
+* [Delete from DB](https://github.com/Eliyayalon/Celiac-Israel/issues/41)
 
 
 ## Team Roles:
-**Libi kroizer & Eliya Ayalon** - Display the DB to the admin and validation of input .<br/>
-**Adiel Reuven & Hallel Davidian & Yehudit Perel** - Link the restaurants to Google Maps (in the user upp).<br/>
+**Libi kroizer & Eliya Ayalon** - work on the admin app .<br/>
+**Adiel Reuven & Hallel Davidian & Yehudit Perel** - work on the user app.<br/>
 
 ## Meeting Summary
 After we met with the members of the association, And showed them the two apps we had prepared

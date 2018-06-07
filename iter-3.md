@@ -14,10 +14,8 @@
 
 
 ### Task for this round:
-* [Add Map](https://github.com/Eliyayalon/Celiac-Israel/issues/20)
-* [validation of input](https://github.com/Eliyayalon/Celiac-Israel/issues/28)
-* [Display the DB to the admin](https://github.com/Eliyayalon/Celiac-Israel/issues/15)
-* security of the app ()
+* [delete from DB](https://github.com/Eliyayalon/Celiac-Israel/issues/41)
+
 
 ## Team Roles:
 **Libi kroizer & Eliya Ayalon** - Display the DB to the admin and validation of input .<br/>

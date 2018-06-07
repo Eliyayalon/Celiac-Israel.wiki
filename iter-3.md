@@ -20,8 +20,8 @@
 
 
 ## Team Roles:
-**Libi kroizer & Eliya Ayalon** - work on the admin app .<br/>
-**Adiel Reuven & Hallel Davidian & Yehudit Perel** - work on the user app.<br/>
+**Libi kroizer & Eliya Ayalon** - work on the **admin** app .<br/>
+**Adiel Reuven & Hallel Davidian & Yehudit Perel** - work on the **user** app.<br/>
 
 ## Meeting Summary
 After we met with the members of the association, And showed them the two apps we had prepared

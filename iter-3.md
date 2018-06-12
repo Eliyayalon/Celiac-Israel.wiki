@@ -10,7 +10,11 @@
 
 
 ## Iteration Goal:
-  In this round - we would like to Link the restaurants to Google Maps (in the user upp), and validation of input on the admin site.
+  In this round - we would like to do:
+* Secure the pages
+* Allow a user to be added to the system only after logging in
+* Allow the user to enter only some of the fields
+* Require user to enter specific fields
 
 
 ### Task for this round:

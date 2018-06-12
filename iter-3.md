@@ -59,7 +59,7 @@ Their additional requirements were the following:
 two weeks 
 estimation for each iteration by milestones [ click here](https://github.com/Eliyayalon/Celiac-Israel/milestones)
 
-### screen shots - End of round image:![task board](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/%E2%80%8F%E2%80%8Fboard.JPG?raw=true)
+### screen shots - End of round image:![task board](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/taskbord-end-iter3.png)
 
 ## Documentation 
 ### Relevant links 
@@ -72,7 +72,7 @@ estimation for each iteration by milestones [ click here](https://github.com/Eli
 
 ## Product review summary
 
-**Admin app - **
+** Admin app - **
 * delete data from the database(still in  process). 
 * Secure the pages (done)
 * Allow a user to be added to the system only after logging in (done)
@@ -80,8 +80,6 @@ estimation for each iteration by milestones [ click here](https://github.com/Eli
 * Require user to enter specific fields (done)
 
 
-In generally, our purpose was learning how to enter and pull data from the database,
-in emphasis on pulling information and learning how it is presented in the application.
 
 ## Retrospective
 ### Process 

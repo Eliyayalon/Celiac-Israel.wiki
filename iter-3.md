@@ -53,7 +53,7 @@ Their additional requirements were the following:
 * Page security - first preference
 * Pop-up at login with terms of use that must press OK 
 
-##-------------------------##
+## ------------------------- 
 
 ### Total Estimation
 two weeks 
@@ -72,13 +72,12 @@ estimation for each iteration by milestones [ click here](https://github.com/Eli
 
 ## Product review summary
 
-**Admin app -**
-* Entering data to database(Continue from previous iteration).
-* Pulling data from the database(still in  process). 
-
-**User app-**
-* Entering data to database
-* Pulling data from the database, and present in user app.
+**Admin app - **
+* delete data from the database(still in  process). 
+* Secure the pages (done)
+* Allow a user to be added to the system only after logging in (done)
+* Allow the user to enter only some of the fields (done)
+* Require user to enter specific fields (done)
 
 
 In generally, our purpose was learning how to enter and pull data from the database,

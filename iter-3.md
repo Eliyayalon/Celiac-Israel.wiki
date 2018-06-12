@@ -109,4 +109,4 @@ We'll check the round 2 code.
 * Insert empty input into user's location field, expect to receive an error message(work). 
 
 ## Next Iteration Planning
-[iteration 3](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-3)
+[iteration 4](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-4)

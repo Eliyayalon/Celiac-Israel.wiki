@@ -72,7 +72,7 @@ estimation for each iteration by milestones [ click here](https://github.com/Eli
 
 ## Product review summary
 
-** Admin app - **
+**Admin app -**
 * delete data from the database(still in  process). 
 * Secure the pages (done)
 * Allow a user to be added to the system only after logging in (done)

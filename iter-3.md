@@ -52,3 +52,64 @@ Their additional requirements were the following:
 ### The two tasks of the Association's first priority
 * Page security - first preference
 * Pop-up at login with terms of use that must press OK 
+
+
+
+### Total Estimation
+two weeks 
+estimation for each iteration by milestones [ click here](https://github.com/Eliyayalon/Celiac-Israel/milestones)
+
+### screen shots - End of round image:![task board](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/%E2%80%8F%E2%80%8Fboard.JPG?raw=true)
+
+## Documentation 
+### Relevant links 
+* [SRS](https://github.com/Eliyayalon/Celiac-Israel/wiki/SRS).<br/>
+* [SDS](https://github.com/Eliyayalon/Celiac-Israel/wiki/SDS).<br/>
+* [User Manual](https://github.com/Eliyayalon/Celiac-Israel/wiki/User-Manual).
+* [Developers Manual](https://github.com/Eliyayalon/Celiac-Israel/wiki/Developers-Manual). 
+* [iter0-ZFR](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-ZFR).
+* [iter1-MVP](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-1--MVP).
+
+## Product review summary
+
+**Admin app -**
+* Entering data to database(Continue from previous iteration).
+* Pulling data from the database(still in  process). 
+
+**User app-**
+* Entering data to database
+* Pulling data from the database, and present in user app.
+
+
+In generally, our purpose was learning how to enter and pull data from the database,
+in emphasis on pulling information and learning how it is presented in the application.
+
+## Retrospective
+### Process 
+fortunately the project progress for this iteration goes as we planned, most of task was Successfully completed but the task of extracting information from the firebase in the admin interface was not finished in this iteration.
+
+### Methods & Tools
+ we are working in angular platform  using Visual Studio Code and save our code documentation using git-hub.  
+each of us written his code on his own local computer' while we performed the actual merging by using github code  versioning system.
+
+### Code review
+During  this iteration  we encountered in many code  problems Such as: technical problems in the github system-on some computers, the applications could not run(githab 's synchronization problem). 
+ 
+we faced with each problem that come up by communication with each other, using helping forms.
+ 
+
+## Testing
+We'll check the round 2 code. 
+### A. with inputs that supposed to work:
+* We will enter data to the database through the administrator's website and check whether they are displayed in the 
+  user's app and on the admin site. (Currently it works in the user but not in the admin)
+
+* In this round, we also made bindings between pages. To test this, we checked that every button clicked went to the required page.
+* enter a location that does not exist in the database, expect to receive an error message(work).
+.
+
+### B. Extreme case
+* Insert empty input into user's location field, expect to receive an error message(work). 
+
+## Next Iteration Planning
+[iteration 3](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-3)

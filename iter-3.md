@@ -83,30 +83,34 @@ estimation for each iteration by milestones [ click here](https://github.com/Eli
 
 ## Retrospective
 ### Process 
-fortunately the project progress for this iteration goes as we planned, most of task was Successfully completed but the task of extracting information from the firebase in the admin interface was not finished in this iteration.
+fortunately the project progress for this iteration goes as we planned, most of task was Successfully completed but the task of delete information from the firebase in the admin interface was not finished in this iteration.
 
 ### Methods & Tools
  we are working in angular platform  using Visual Studio Code and save our code documentation using git-hub.  
 each of us written his code on his own local computer' while we performed the actual merging by using github code  versioning system.
 
 ### Code review
-During  this iteration  we encountered in many code  problems Such as: technical problems in the github system-on some computers, the applications could not run(githab 's synchronization problem). 
- 
 we faced with each problem that come up by communication with each other, using helping forms.
  
 
 ## Testing
-We'll check the round 2 code. 
+We'll check the round 3 code. 
 ### A. with inputs that supposed to work:
-* We will enter data to the database through the administrator's website and check whether they are displayed in the 
-  user's app and on the admin site. (Currently it works in the user but not in the admin)
 
-* In this round, we also made bindings between pages. To test this, we checked that every button clicked went to the required page.
-* enter a location that does not exist in the database, expect to receive an error message(work).
-.
+**Task Check: Only some of the fields are inserted**
+We will enter only some of the fields and check whether the restaurant has been added to the database and whether it is displayed on the admin's home screen (work)
+
+**Task Check: Page security**
+* we enter url to pages inside the admin without logging in and expect that the browser will leave us on the login screen (work)
+* we entered the system with an email and password and we expect the browser to enter us (work)
+
+**Switch between pages**
+The transition between pages works as expected
 
 ### B. Extreme case
-* Insert empty input into user's location field, expect to receive an error message(work). 
+*We will add a restaurant without entering one of the required fields - We expect that the system will not place the restaurant in the database 
+after check: The system does not enter the restaurant - but there is an error message in the console (f12)
+We'll take care of it
 
 ## Next Iteration Planning
 [iteration 4](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-4)

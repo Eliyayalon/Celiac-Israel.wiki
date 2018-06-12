@@ -15,13 +15,14 @@
 * Allow a user to be added to the system only after logging in
 * Allow the user to enter only some of the fields
 * Require user to enter specific fields
+* Allow delete restaurant
 
 
 ### Task for this round:
 * [Page security](https://github.com/Eliyayalon/Celiac-Israel/issues/21)
-* [Terms of use for downloading the app](https://github.com/Eliyayalon/Celiac-Israel/issues/32)
 * [Delete from DB](https://github.com/Eliyayalon/Celiac-Israel/issues/41)
-
+* [Registration will be within the system](https://github.com/Eliyayalon/Celiac-Israel/issues/35)
+* [Display only the fields filled to that place](https://github.com/Eliyayalon/Celiac-Israel/issues/38)
 
 ## Team Roles:
 **Libi kroizer & Eliya Ayalon** - work on the **admin** app .<br/>

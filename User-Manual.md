@@ -19,3 +19,7 @@ For any problem and technical support you can contact via github  by living  mas
 ![list places](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/list%20places%20admin.png)
 ![add-place](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/add-place.png)
 ![add-admin](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/add-admin.png)
+![hebrew](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/hebrewOnly%20user.PNG)
+![list](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/list%20of%20places%20user.PNG)
+![details](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/Details%20user.PNG)
+![about](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/about%20user.PNG)

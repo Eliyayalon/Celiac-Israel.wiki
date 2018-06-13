@@ -23,3 +23,12 @@ For any problem and technical support you can contact via github  by living  mas
 ![list](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/list%20of%20places%20user.PNG)
 ![details](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/Details%20user.PNG)
 ![about](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/about%20user.PNG)
+
+
+
+## Data Security
+
+* Admin system pages are secure, that is, If someone try to enter the admin's pages by the URL and his is not logged in then the pages will be blocked and he'll get to the login screen
+
+* in the user app can only enter letters in Hebrew - This will block the user from inserting code instead of input thereby breaking through the system
+

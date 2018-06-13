@@ -15,4 +15,7 @@ When a celiac patient searches for a restaurant / grocery store / hotel that sel
 ## Technical Support and Bugs
 For any problem and technical support you can contact via github  by living  massage in the github-account of one of our member of this projects.
 
-
+![login](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/login.png)
+![list places](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/list%20places%20admin.png)
+![add-place](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/add-place.png)
+![add-admin](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/add-admin.png)

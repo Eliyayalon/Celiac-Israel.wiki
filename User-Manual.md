@@ -23,30 +23,30 @@ The home screen displays all the places listed in the database, Click on the nam
 Click Edit - you can edit the place<br/>
 Clicking Add Restaurant will come to the page where you enter the restaurant details
 Clicking Add User will come to the page where you add a user
-A user added to the system can also add / delete and edit places.
-![list places](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/list%20places%20admin.png)
-You can filter the restaurants shown by location and type of business
-![filter](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/filter.PNG)
-Add restaurant screen
+A user added to the system can also add / delete and edit places.<br/>
+![list places](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/list%20places%20admin.png)<br/>
+You can filter the restaurants shown by location and type of business<br/>
+![filter](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/filter.PNG)<br/>
+Add restaurant screen<br/>
 ![add-place1](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/addPlace1.PNG)
 ![add-place2](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/addPlace2.PNG)
-Add user screen
-![add-admin](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/add-admin.png)
+Add user screen<br/>
+![add-admin](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/add-admin.png)<br/><br/>
 ## User app
-home screen:
-![home](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/homeUser.PNG)
-in the home screen - need to Insert a name of place (in hebrew only)
-![hebrew](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/hebrewOnly%20user.PNG)
-Entering a place name that exists in the database will take the user to a screen that shows the existing places in the selected location
-![list](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/list%20of%20places%20user.PNG)
-Clicking on the place image will take the user to the details of the place
-![details](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/Details%20user.PNG)
-Clicking the button will take the user to an explanation screen about the association and the application
-![about](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/about%20user.PNG)
+home screen:<br/>
+![home](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/homeUser.PNG)<br/>
+in the home screen - need to Insert a name of place (in hebrew only)<br/>
+![hebrew](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/hebrewOnly%20user.PNG)<br/>
+Entering a place name that exists in the database will take the user to a screen that shows the existing places in the selected location<br/>
+![list](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/list%20of%20places%20user.PNG)<br/>
+Clicking on the place image will take the user to the details of the place<br/>
+![details](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/Details%20user.PNG)<br/>
+Clicking the button will take the user to an explanation screen about the association and the application<br/>
+![about](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/about%20user.PNG)<br/>
 
 **Types of errors**
 1. Click "Search" without writing anything
-2. Search for a place that is not in the database
+2. Search for a place that is not in the database<br/>
 ![needPlace](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/needPlace.PNG)
 ![notEexist](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/notEexist.PNG)
 

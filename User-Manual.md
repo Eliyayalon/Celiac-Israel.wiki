@@ -15,10 +15,23 @@ When a celiac patient searches for a restaurant / grocery store / hotel that sel
 ## Technical Support and Bugs
 For any problem and technical support you can contact via github  by living  massage in the github-account of one of our member of this projects.
 
+# Software explanation
+## Admin app
+To use the system - must first connect with an existing user, from this screen can not create an account - So that a user outside the organization can not sign in
 ![login](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/loginAdmin.png)
+The home screen displays all the places listed in the database, Click on the name of the place - will display the details of the place, Click Delete - will display a message "Are you sure?" If so, the place will be deleted from the database
+Click Edit - you can edit the place<br/>
+Clicking Add Restaurant will come to the page where you enter the restaurant details
+Clicking Add User will come to the page where you add a user
+A user added to the system can also add / delete and edit places
+You can filter the restaurants shown by location and type of business
+
+![filter](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/filter.PNG)
 ![list places](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/list%20places%20admin.png)
-![add-place](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/add-place.png)
+![add-place1](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/addPlace1.PNG)
+![add-place2](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/addPlace2.PNG)
 ![add-admin](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/add-admin.png)
+
 ![hebrew](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/hebrewOnly%20user.PNG)
 ![list](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/list%20of%20places%20user.PNG)
 ![details](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/Details%20user.PNG)

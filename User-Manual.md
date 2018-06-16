@@ -57,3 +57,15 @@ Clicking the button will take the user to an explanation screen about the associ
 
 * in the user app can only enter letters in Hebrew - This will block the user from inserting code instead of input thereby breaking through the system
 
+## Development process
+The development process was divided into 4 iterations in the Agile style. 
+The duration of each round was two weeks.<br> 
+The first round - the purpose of this iteration was to start writing code, opening projects in Angular of admin and user systems(MVP - minimal viable product), and starting of the review working with a database.<br>
+Round 2 - The purpose of the this round was to extract data from the database and to present it in an admin and user apps.<br>
+Round 3 - Data Security – implementation security requirements such as securing pages and inserting permitted information.<br>
+Round 4 - Last round, the end of the two apps, some corrections and improved visibility of the applications.<br>
+
+* The two-week range for each round was an appropriate duration because each round had quite a few tasks to do and finish.
+At the end of each round we received a grade on the work, and it helped us in understanding how to perform security testing software improvements that we did not pay attention it.In addition, providing a grade on each round gives a good incentive to edit the documents effectively.
+
+

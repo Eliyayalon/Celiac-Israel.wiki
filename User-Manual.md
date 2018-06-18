@@ -71,11 +71,11 @@ At the end of each round we received a grade on the work, and it helped us in un
 ## Lessons from the project:
 
 After we experienced the different systems, and encountered difficulties we realized that there are things that should be done next time to improve and streamline the work:
-* Understand in depth the systems used before starting to work with them (In our case: Github, Desktop , Visual Basic and Firebase) In order not to get stuck in the middle of the project.
-* Should more clearly divide the tasks among the team members and determine more specific schedule for each task.
-* Tests !!! - One of our most important lessons is to test the project all the time over and over, every time when edit the code  should check that it did not hit the previous functionality
+1. Understand in depth the systems used before starting to work with them (In our case: Github, Desktop , Visual Basic and Firebase) In order not to get stuck in the middle of the project.
+2. Should more clearly divide the tasks among the team members and determine more specific schedule for each task.
+3. Tests !!! - One of our most important lessons is to test the project all the time over and over, every time when edit the code  should check that it did not hit the previous functionality
 Which leads to another lesson - it is useful to work with automated testing software,
 This means that tests will run on the project and will check all the functionality frequently.
 
-- Working with the customer was significant and contributing. This was the first time we developed a real product, so the motivation to do the project was really high.
+* Working with the customer was significant and contributing. This was the first time we developed a real product, so the motivation to do the project was really high.
 

@@ -68,6 +68,12 @@ Round 4 - Last round, the end of the two apps, some corrections and improved vis
 * The two-week range for each round was an appropriate duration because each round had quite a few tasks to do and finish.
 At the end of each round we received a grade on the work, and it helped us in understanding how to perform security testing software improvements that we did not pay attention it.In addition, providing a grade on each round gives a good incentive to edit the documents effectively.
 
+## Working with Git and Github:
+One of the amazing tools we've acquired thanks to our course in software engineering, it's working with git and github.
+In the past, when we worked in previous courses in pairs on projects where we were writing code, we always found it hard to combine the codes.
+When we started the project we had a great fear of this issue because we were working with a team of five people.
+the moment the lecturer introduced us to git, the work became more fluid and easier to perform
+
 ## Lessons from the project:
 
 After we experienced the different systems, and encountered difficulties we realized that there are things that should be done next time to improve and streamline the work:

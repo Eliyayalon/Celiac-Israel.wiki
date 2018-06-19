@@ -45,26 +45,31 @@ estimation for each iteration by milestones [ click here](https://github.com/Eli
 
 ## Product review summary
 
-**Admin app -** ---------------------------------------------change
-* delete data from the database(still in  process). 
-* Secure the pages (done)
-* Allow a user to be added to the system only after logging in (done)
-* Allow the user to enter only some of the fields (done)
-* Require user to enter specific fields (done)
+**Admin app -** 
+* We've improved the sign-in system to the app
+  This means, before that, each user-name and password could be entered to the system,
+  And now only registered people in the database can log-in.
+* We added a circle that shows a loading while the page loads
+  So that the user does not think the software is stuck
+  And understand that he must wait
+* We finished the possibility of editing a restaurant and delete restaurant.
+
+**Admin app -** 
+* We designed the app
 
 
 
 ## Retrospective
-### Process ---------------------------------------------change
-fortunately the project progress for this iteration goes as we planned, most of task was Successfully completed but the task of delete information from the firebase in the admin interface was not finished in this iteration.
+### Process 
+We have completed all the requirements of the customer, both applications are ready!
 
 ### Methods & Tools
  we are working in angular platform  using Visual Studio Code and save our code documentation using git-hub.  
 each of us written his code on his own local computer' while we performed the actual merging by using github code  versioning system.
 
 ### Code review
-we faced with each problem that come up by communication with each other, using helping forms.
- 
+we faced with each problem that come up by communication with each other.
+
 
 ## Testing ---------------------------------------------change
 We'll check the round 3 code. 

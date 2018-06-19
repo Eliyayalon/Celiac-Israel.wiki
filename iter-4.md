@@ -8,12 +8,17 @@
 🔹 [Retrospective](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-4#retrospective)<br/>
 🔹 [Testing](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-4#testing)<br/>
 
+[Project summary](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-4#project-summary)<br/>
+🔹[Development process](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-4#development-process)
+
+Project summary
 ## Iteration Goal:
   In this round - we would like to finish both apps :
 * Continue editing and deleting from the database
 * Filter restaurants in the admin by date
-* Filter restaurants in the user
+*  fix Filter restaurants in the user
 * fix login
+* final design
 
 ## Task for this round:
 * [Filter Admin](https://github.com/Eliyayalon/Celiac-Israel/issues/36)
@@ -42,7 +47,7 @@ estimation for each iteration by milestones [ click here](https://github.com/Eli
 * [Developers Manual](https://github.com/Eliyayalon/Celiac-Israel/wiki/Developers-Manual). 
 * [iter0-ZFR](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-ZFR).
 * [iter1-MVP](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-1--MVP).
-
+## Product review summary
 **Admin app -** 
 * We've improved the sign-in system to the app
   This means, before that, each user-name and password could be entered to the system,
@@ -55,7 +60,7 @@ estimation for each iteration by milestones [ click here](https://github.com/Eli
 **User app -** 
 * We designed the app
 
-
+In general, we dealt in this iteration  on the last Feature , with emphasis on the design of the applications, and met all the requirements we agreed on
 
 ## Retrospective
 ### Process 
@@ -65,7 +70,7 @@ We have completed all the requirements of the customer, both applications are re
 each of us written his code on his own local computer' while we performed the actual merging by using github code  versioning system.
 
 ### Code review
-we faced with each problem that come up by communication with each other.
+we faced with each problem that come up by communication with each other , using helping forms and by And consulting with our Course guides.
  
 
 ## Testing
@@ -105,6 +110,7 @@ The product will be delivered in three ways:
    * The code and comprehensive documentation will be delivered through our GitHub repository
 
 # Lessons and conclusions
+## Project-wide retrospective
 ### agile method
 The two-week range for each round was an appropriate duration because each round had quite a few tasks to do and finish.
 At the end of each round we received a grade on the work, and it helped us in understanding how to perform security testing software improvements that we did not pay attention it.In addition, providing a grade on each round gives a good incentive to edit the documents effectively.

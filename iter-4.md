@@ -136,3 +136,8 @@ in the admin application we was asked to care of register system
 
 
 * in the user app can only enter letters in Hebrew - This will block the user from inserting code instead of input thereby breaking through the system
+
+## Our future plans with the Celiac Association App
+At the moment, we have no plans to continue working on the application. 
+In the future we may want to continue with them as a final project in the fourth year of our studies, or perhaps with a symbolic fee, but we can't make any commitments.
+The entire code is in github, if our clients want to continue with the project we will be happy to answer questions about the written code.

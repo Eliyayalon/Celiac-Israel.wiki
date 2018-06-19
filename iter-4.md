@@ -128,7 +128,10 @@ When we started the project we had a great fear of this issue because we were wo
 the moment the lecturer introduced us to git, the work became much easier to perform
 
 ### working with the client
-Working with the customer was significant and contributing. This was the first time we developed a real product, so the motivation to do the project was really high.
+Working with the customer was significant and contributing. This was the first time we developed a real product, so the motivation to do the project was really high.</br>
+and the were very understanding and pleasant clients to work with.
+
+
 
 After we experienced the different systems, and encountered difficulties we realized that there are things that should be done next time to improve and streamline the work:
 *  Understand in depth the systems used before starting to work with them (In our case: Github, Desktop , Visual Basic and 
@@ -137,14 +140,16 @@ After we experienced the different systems, and encountered difficulties we real
 * Tests !!! - One of our most important lessons is to test the project all the time over and over, every time when edit 
   the code should check that it did not hit the previous functionality
   This means that tests will run on the project and will check all the functionality frequently.
-* Do not take on tasks that we can not stand by them , as a result of luck of ec
+* Do not take on tasks that we can not stand by them , as a result of luck of experience and time
+  for example, we did not manage to reach a part of a map connection and reached an agreement with the client that we 
+  would not do this
+
 
 ## Data Security
 We took care of securing the information in both admin and user app by doing the following: 
 * prevent unregistered users from logging in
 * Make sure that only an existing user can add a new user
 * Make sure that when we pull or delete information from Firebase, the system works seamlessly without bugs and loopholes
-
 
 * in the user app the user can only enter letters in Hebrew - This will block the user from inserting code instead of input thereby breaking through the system
 

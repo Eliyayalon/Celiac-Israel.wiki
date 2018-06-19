@@ -109,7 +109,7 @@ The product will be delivered in three ways:
 The two-week range for each round was an appropriate duration because each round had quite a few tasks to do and finish.
 At the end of each round we received a grade on the work, and it helped us in understanding how to perform security testing software improvements that we did not pay attention it.In addition, providing a grade on each round gives a good incentive to edit the documents effectively.
 
-### Working with Git and Github:
+### Working with Git and Github -  main topic discussion 
 One of the amazing tools we've acquired thanks to our course in software engineering, it's working with git and github.
 In the past, when we worked in previous courses in pairs on projects where we were writing code, we always found it hard to combine the codes.
 When we started the project we had a great fear of this issue because we were working with a team of five people.

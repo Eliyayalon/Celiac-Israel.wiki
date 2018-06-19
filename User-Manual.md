@@ -36,7 +36,7 @@ You can filter the restaurants shown by location and type of business<br/>
 You can edit the details of the restaurant.<br/>
 ![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/%E2%80%8F%E2%80%8Fedit1.JPG?raw=true)
 You can delete the restaurant,and the app making sure the editor really wants to delete the restaurant and he did not press the delete button accidentally.<br/>
-![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/delete1.JPG?raw=true)
+![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/delete1.JPG?raw=true)<br/>
 Add restaurant screen<br/>
 ![add-place1](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/%E2%80%8F%E2%80%8Faddeditscreen1.JPG?raw=true)
 

@@ -128,14 +128,13 @@ After we experienced the different systems, and encountered difficulties we real
 * Do not take on tasks that we can not stand by them , as a result of luck of ec
 
 ## Data Security
-in our product  we take of the security  by the next step 
-in the admin application we was asked to care of register system 
+We took care of securing the information in both admin and user app by doing the following: 
 * prevent unregistered users from logging in
 * Make sure that only an existing user can add a new user
-* make sure that when we taking 
+* Make sure that when we pull or delete information from Firebase, the system works seamlessly without bugs and loopholes
 
 
-* in the user app can only enter letters in Hebrew - This will block the user from inserting code instead of input thereby breaking through the system
+* in the user app the user can only enter letters in Hebrew - This will block the user from inserting code instead of input thereby breaking through the system
 
 ## Our future plans with the Celiac Association App
 At the moment, we have no plans to continue working on the application. 

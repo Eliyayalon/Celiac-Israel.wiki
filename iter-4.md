@@ -68,16 +68,19 @@ each of us written his code on his own local computer' while we performed the ac
 we faced with each problem that come up by communication with each other.
  
 
-## Testing ---------------------------------------------change
-We'll check the round 3 code. 
+## Testing
+We'll check the round 4 code. 
 ### A. with inputs that supposed to work:
 
-**Task Check: Only some of the fields are inserted**
-We will enter only some of the fields and check whether the restaurant has been added to the database and whether it is displayed on the admin's home screen (work)
+**Login check:**
+* Enter a user name and password that exists in the DB, And we expect to enter the pages of the admin (work).
+* Enter a user name and password that does not exist in the DB, And we expect to message 'user-name or password incorrect' (work).
 
-**Task Check: Page security**
-* we enter url to pages inside the admin without logging in and expect that the browser will leave us on the login screen (work)
-* we entered the system with an email and password and we expect the browser to enter us (work)
+**Delete button**
+* we push on delete button - and expecting that the resturnt that we try to delete - delete from the DB (work).
+
+**Edit button**
+* we push on delete button, and made some changes - expecting that the details have changed in the database, in the user, in the admin (in the adin work, in the DB there are some problems).
 
 
 ## Data Security

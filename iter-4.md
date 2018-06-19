@@ -54,7 +54,7 @@ estimation for each iteration by milestones [ click here](https://github.com/Eli
   And understand that he must wait
 * We finished the possibility of editing a restaurant and delete restaurant.
 
-**Admin app -** 
+**User app -** 
 * We designed the app
 
 

@@ -49,13 +49,13 @@ If the email does not exist or the email is already in use or the password is to
 ![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/%E2%80%8F%E2%80%8Falert2.JPG?raw=true)
 ## User app
 home screen:<br/>
-![home](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/homeUser.PNG)<br/>
+![home](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/home-page-updated.PNG)<br/>
 in the home screen - need to Insert a name of place (in hebrew only)<br/>
-![hebrew](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/hebrewOnly%20user.PNG)<br/>
-Entering a place name that exists in the database will take the user to a screen that shows the existing places in the selected location<br/>
-![list](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/list%20of%20places%20user.PNG)<br/>
+![hebrew](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/letter-hebre-only.PNG)<br/>
+Entering a location name that exists in the database will take the user to a screen that shows the existing places in the selected location<br/>
+![list](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/list-resturants-updated.PNG)<br/>
 Clicking on the place image will take the user to the details of the place<br/>
-![details](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/Details%20user.PNG)<br/>
+![details](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/place-details-updated.PNG)<br/>
 Clicking the button will take the user to an explanation screen about the association and the application<br/>
 ![about](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/about%20user.PNG)<br/>
 **Switch between pages**

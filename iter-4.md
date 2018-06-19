@@ -43,8 +43,6 @@ estimation for each iteration by milestones [ click here](https://github.com/Eli
 * [iter0-ZFR](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-ZFR).
 * [iter1-MVP](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-1--MVP).
 
-## Product review summary
-
 **Admin app -** 
 * We've improved the sign-in system to the app
   This means, before that, each user-name and password could be entered to the system,
@@ -62,14 +60,13 @@ estimation for each iteration by milestones [ click here](https://github.com/Eli
 ## Retrospective
 ### Process 
 We have completed all the requirements of the customer, both applications are ready!
-
 ### Methods & Tools
  we are working in angular platform  using Visual Studio Code and save our code documentation using git-hub.  
 each of us written his code on his own local computer' while we performed the actual merging by using github code  versioning system.
 
 ### Code review
 we faced with each problem that come up by communication with each other.
-
+ 
 
 ## Testing ---------------------------------------------change
 We'll check the round 3 code. 
@@ -90,12 +87,6 @@ We will enter only some of the fields and check whether the restaurant has been 
 * in the user app can only enter letters in Hebrew - This will block the user from inserting code instead of input thereby breaking through the system
 
 # Project summary
-## Delivery
-The product will be delivered in three ways:
-             * Web site for the admin management that can be found at this Address: 
-   * user application -app application for general public  that can be found at this Address:   
-   * The code and comprehensive documentation will be delivered through our GitHub repository
-
 ## Development process
 The development process was divided into 4 iterations in the Agile style. 
 The duration of each round was two weeks.<br> 
@@ -104,24 +95,41 @@ Round 2 - The purpose of the this round was to extract data from the database an
 Round 3 - Data Security – implementation security requirements such as securing pages and inserting permitted information.<br>
 Round 4 - Last round, the end of the two apps, some corrections and improved visibility of the applications.<br>
 
-* The two-week range for each round was an appropriate duration because each round had quite a few tasks to do and finish.
+## Delivery
+The product will be delivered in three ways:
+   *  Web site for the admin management that can be found at this Address:
+   * user application -app application for general public  that can be found at this Address:  
+   * The code and comprehensive documentation will be delivered through our GitHub repository
+
+# Lessons and conclusions
+### agile method
+The two-week range for each round was an appropriate duration because each round had quite a few tasks to do and finish.
 At the end of each round we received a grade on the work, and it helped us in understanding how to perform security testing software improvements that we did not pay attention it.In addition, providing a grade on each round gives a good incentive to edit the documents effectively.
 
-## Working with Git and Github:
+### Working with Git and Github:
 One of the amazing tools we've acquired thanks to our course in software engineering, it's working with git and github.
 In the past, when we worked in previous courses in pairs on projects where we were writing code, we always found it hard to combine the codes.
 When we started the project we had a great fear of this issue because we were working with a team of five people.
 the moment the lecturer introduced us to git, the work became more fluid and easier to perform
 
-## Lessons from the project:
+### working with the client
+Working with the customer was significant and contributing. This was the first time we developed a real product, so the motivation to do the project was really high.
 
 After we experienced the different systems, and encountered difficulties we realized that there are things that should be done next time to improve and streamline the work:
-1. Understand in depth the systems used before starting to work with them (In our case: Github, Desktop , Visual Basic and Firebase) In order not to get stuck in the middle of the project.
-2. Should more clearly divide the tasks among the team members and determine more specific schedule for each task.
-3. Tests !!! - One of our most important lessons is to test the project all the time over and over, every time when edit the code  should check that it did not hit the previous functionality
-Which leads to another lesson - it is useful to work with automated testing software,
-This means that tests will run on the project and will check all the functionality frequently.
+*  Understand in depth the systems used before starting to work with them (In our case: Github, Desktop , Visual Basic and 
+   Firebase) In order not to get stuck in the middle of the project.
+*  Should more clearly divide the tasks among the team members and determine more specific schedule for each task.
+* Tests !!! - One of our most important lessons is to test the project all the time over and over, every time when edit 
+  the code should check that it did not hit the previous functionality
+  This means that tests will run on the project and will check all the functionality frequently.
+* Do not take on tasks that we can not stand by them , as a result of luck of ec
 
-* Working with the customer was significant and contributing. This was the first time we developed a real product, so the motivation to do the project was really high.
+## Data Security
+in our product  we take of the security  by the next step 
+in the admin application we was asked to care of register system 
+* prevent unregistered users from logging in
+* Make sure that only an existing user can add a new user
+* make sure that when we taking 
 
 
+* in the user app can only enter letters in Hebrew - This will block the user from inserting code instead of input thereby breaking through the system

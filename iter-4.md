@@ -26,7 +26,9 @@
 two weeks 
 estimation for each iteration by milestones [ click here](https://github.com/Eliyayalon/Celiac-Israel/milestones)
 
-### screen shots - End of round image:-------put image!!!!!!!!!!!!!!!!!!!!!!!! 
+### screen shots - End of round image:
+
+![task board](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/taskboard-iter4.PNG)
 
 ## Documentation 
 ### Relevant links 

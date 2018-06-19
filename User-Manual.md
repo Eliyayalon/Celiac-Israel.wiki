@@ -33,6 +33,10 @@ A user added to the system can also add / delete and edit places.<br/>
 ![list places](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/%E2%80%8F%E2%80%8Fmainscreen1.JPG?raw=true)<br/>
 You can filter the restaurants shown by location and type of business<br/>
 ![filter](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/filter.PNG)<br/>
+You can edit the details of the restaurant.<br/>
+![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/%E2%80%8F%E2%80%8Fedit1.JPG?raw=true)
+You can delete the restaurant,and the app making sure the editor really wants to delete the restaurant and he did not press the delete button accidentally.<br/>
+![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/delete1.JPG?raw=true)
 Add restaurant screen<br/>
 ![add-place1](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/%E2%80%8F%E2%80%8Faddeditscreen1.JPG?raw=true)
 

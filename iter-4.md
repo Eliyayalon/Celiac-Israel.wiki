@@ -136,6 +136,12 @@ We took care of securing the information in both admin and user app by doing the
 
 * in the user app the user can only enter letters in Hebrew - This will block the user from inserting code instead of input thereby breaking through the system
 
+## Our Team Values
+As a group of five people, it was very important for us to maintain a pleasant atmosphere during the project -  we always raised our problems with the group and solved them together.
+It was also important to us that the work should be divided equally in the team, therefore we always divided the work into small parts so that we would all contribute equally.
+Throughout the project we helped one another when an unresolved problem arose.
+We think that we have met the goals of the teamwork that we set for ourselves.
+
 ## Our future plans with the Celiac Association App
 At the moment, we have no plans to continue working on the application. 
 In the future we may want to continue with them as a final project in the fourth year of our studies, or perhaps with a symbolic fee, but we can't make any commitments.

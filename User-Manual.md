@@ -49,4 +49,18 @@ Clicking on the place image will take the user to the details of the place<br/>
 ![details](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/Details%20user.PNG)<br/>
 Clicking the button will take the user to an explanation screen about the association and the application<br/>
 ![about](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/about%20user.PNG)<br/>
+**Switch between pages**
+The transition between pages works as expected
+
+### B. Extreme case
+*We will add a restaurant without entering one of the required fields - We expect that the system will not place the restaurant in the database 
+after check: The system does not enter the restaurant - but there is an error message in the console (f12)
+We'll take care of it
+
+**Types of errors**
+1. Click "Search" without writing anything
+2. Search for a place that is not in the database<br/>
+![needPlace](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/needPlace.PNG)
+![notEexist](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/notEexist.PNG)
+
 

@@ -113,7 +113,7 @@ At the end of each round we received a grade on the work, and it helped us in un
 One of the amazing tools we've acquired thanks to our course in software engineering, it's working with git and github.
 In the past, when we worked in previous courses in pairs on projects where we were writing code, we always found it hard to combine the codes.
 When we started the project we had a great fear of this issue because we were working with a team of five people.
-the moment the lecturer introduced us to git, the work became more fluid and easier to perform
+the moment the lecturer introduced us to git, the work became much easier to perform
 
 ### working with the client
 Working with the customer was significant and contributing. This was the first time we developed a real product, so the motivation to do the project was really high.

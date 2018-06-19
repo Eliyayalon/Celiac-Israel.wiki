@@ -30,14 +30,14 @@ Click Edit - you can edit the place<br/>
 Clicking Add Restaurant will come to the page where you enter the restaurant details
 Clicking Add User will come to the page where you add a user
 A user added to the system can also add / delete and edit places.<br/>
-![list places](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/list%20places%20admin.png)<br/>
+![list places](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/%E2%80%8F%E2%80%8Fmainscreen1.JPG?raw=true)<br/>
 You can filter the restaurants shown by location and type of business<br/>
 ![filter](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/filter.PNG)<br/>
 Add restaurant screen<br/>
-![add-place1](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/addPlace1.PNG)
-![add-place2](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/addPlace2.PNG)
+![add-place1](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/%E2%80%8F%E2%80%8Faddeditscreen1.JPG?raw=true)
+
 Add user screen<br/>
-![add-admin](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/add-admin.png)<br/><br/>
+![add-admin](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/adduser1.JPG?raw=true)<br/><br/>
 ## User app
 home screen:<br/>
 ![home](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/homeUser.PNG)<br/>

@@ -25,6 +25,8 @@ user application: for the good use  of you,general public.
 ## Admin app-
 To use the system - must first connect with an existing user, from this screen can not create an account - So that a user outside the organization can not sign in
 ![login](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/loginAdmin.png)
+If the user name or password is incorrect, a notification alert pops up.<br/>
+![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/%E2%80%8F%E2%80%8Falert1.JPG?raw=true)
 The home screen displays all the places listed in the database, Click on the name of the place - will display the details of the place, Click Delete - will display a message "Are you sure?" If so, the place will be deleted from the database
 Click Edit - you can edit the place<br/>
 Clicking Add Restaurant will come to the page where you enter the restaurant details
@@ -42,6 +44,8 @@ Add restaurant screen<br/>
 
 Add user screen<br/>
 ![add-admin](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/adduser1.JPG?raw=true)<br/><br/>
+If the email does not exist or the email is already in use or the password is too short, an alert alerts you.<br/>
+![](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/%E2%80%8F%E2%80%8Falert2.JPG?raw=true)
 ## User app
 home screen:<br/>
 ![home](https://github.com/Eliyayalon/Celiac-Israel/blob/master/image/Screenshots/homeUser.PNG)<br/>

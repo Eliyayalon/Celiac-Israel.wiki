@@ -77,10 +77,39 @@ We will enter only some of the fields and check whether the restaurant has been 
 * we enter url to pages inside the admin without logging in and expect that the browser will leave us on the login screen (work)
 * we entered the system with an email and password and we expect the browser to enter us (work)
 
-**Switch between pages**
-The transition between pages works as expected
 
-### B. Extreme case
-*We will add a restaurant without entering one of the required fields - We expect that the system will not place the restaurant in the database 
-after check: The system does not enter the restaurant - but there is an error message in the console (f12)
-We'll take care of it
+## Data Security
+
+* Admin system pages are secure, that is, If someone try to enter the admin's pages by the URL and his is not logged in then the pages will be blocked and he'll get to the login screen
+
+* in the user app can only enter letters in Hebrew - This will block the user from inserting code instead of input thereby breaking through the system
+
+## Development process
+The development process was divided into 4 iterations in the Agile style. 
+The duration of each round was two weeks.<br> 
+The first round - the purpose of this iteration was to start writing code, opening projects in Angular of admin and user systems(MVP - minimal viable product), and starting of the review working with a database.<br>
+Round 2 - The purpose of the this round was to extract data from the database and to present it in an admin and user apps.<br>
+Round 3 - Data Security – implementation security requirements such as securing pages and inserting permitted information.<br>
+Round 4 - Last round, the end of the two apps, some corrections and improved visibility of the applications.<br>
+
+* The two-week range for each round was an appropriate duration because each round had quite a few tasks to do and finish.
+At the end of each round we received a grade on the work, and it helped us in understanding how to perform security testing software improvements that we did not pay attention it.In addition, providing a grade on each round gives a good incentive to edit the documents effectively.
+
+## Working with Git and Github:
+One of the amazing tools we've acquired thanks to our course in software engineering, it's working with git and github.
+In the past, when we worked in previous courses in pairs on projects where we were writing code, we always found it hard to combine the codes.
+When we started the project we had a great fear of this issue because we were working with a team of five people.
+the moment the lecturer introduced us to git, the work became more fluid and easier to perform
+
+## Lessons from the project:
+
+After we experienced the different systems, and encountered difficulties we realized that there are things that should be done next time to improve and streamline the work:
+1. Understand in depth the systems used before starting to work with them (In our case: Github, Desktop , Visual Basic and Firebase) In order not to get stuck in the middle of the project.
+2. Should more clearly divide the tasks among the team members and determine more specific schedule for each task.
+3. Tests !!! - One of our most important lessons is to test the project all the time over and over, every time when edit the code  should check that it did not hit the previous functionality
+Which leads to another lesson - it is useful to work with automated testing software,
+This means that tests will run on the project and will check all the functionality frequently.
+
+* Working with the customer was significant and contributing. This was the first time we developed a real product, so the motivation to do the project was really high.
+
+

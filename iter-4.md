@@ -7,11 +7,14 @@
 🔹 [Product review summary](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-4#product-review-summary)<br/>
 🔹 [Retrospective](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-4#retrospective)<br/>
 🔹 [Testing](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-4#testing)<br/>
+### Project summary
+🔹[Development process](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-4#development-process)<br/>
+🔹[Delivery](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-4t#delivery)<br/>
+🔹 [Lessons and conclusions](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-4t#development-process)<br/>
+🔹[Data Security](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-4#data-security-1)<br/>
+🔹[Our Team Values](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-4#our-team-values)<br/>
+🔹 [Our future plans with the Celiac Association App](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-4#our-future-plans-with-the-celiac-association-app)<br/>
 
-[Project summary](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-4#project-summary)<br/>
-🔹[Development process](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-4#development-process)
-
-Project summary
 ## Iteration Goal:
   In this round - we would like to finish both apps :
 * Continue editing and deleting from the database
@@ -47,6 +50,9 @@ estimation for each iteration by milestones [ click here](https://github.com/Eli
 * [Developers Manual](https://github.com/Eliyayalon/Celiac-Israel/wiki/Developers-Manual). 
 * [iter0-ZFR](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-ZFR).
 * [iter1-MVP](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-1--MVP).
+* [iter2](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-2)
+*[iter3](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-3)
+
 ## Product review summary
 **Admin app -** 
 * We've improved the sign-in system to the app

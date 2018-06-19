@@ -84,6 +84,13 @@ We will enter only some of the fields and check whether the restaurant has been 
 
 * in the user app can only enter letters in Hebrew - This will block the user from inserting code instead of input thereby breaking through the system
 
+# Project summary
+## Delivery
+The product will be delivered in three ways:
+             * Web site for the admin management that can be found at this Address: 
+   * user application -app application for general public  that can be found at this Address:   
+   * The code and comprehensive documentation will be delivered through our GitHub repository
+
 ## Development process
 The development process was divided into 4 iterations in the Agile style. 
 The duration of each round was two weeks.<br> 

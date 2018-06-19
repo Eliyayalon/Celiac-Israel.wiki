@@ -50,8 +50,8 @@ estimation for each iteration by milestones [ click here](https://github.com/Eli
 * [Developers Manual](https://github.com/Eliyayalon/Celiac-Israel/wiki/Developers-Manual). 
 * [iter0-ZFR](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-0-ZFR).
 * [iter1-MVP](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-1--MVP).
-* [iter2](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-2)
-*[iter3](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-3)
+* [iter2](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-2).
+* [iter3](https://github.com/Eliyayalon/Celiac-Israel/wiki/iter-3)
 
 ## Product review summary
 **Admin app -** 
